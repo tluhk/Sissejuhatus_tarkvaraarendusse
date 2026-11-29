@@ -91,7 +91,7 @@ opetaja-juhis.md              ettevalmistus ja realistlik ajakava
 
 Säilita kehtiv projektikorraldus: ühine repo organisatsioonis `TLUHK-RIF26`, enda Issue ja haru, sisuline commit, PR, kaaslase ülevaatus ja merge. Harud ning commit'i sõnumid on inglise keeles. Haru kuju on `issue-<number>-<short-english-description>` ja tahvli olekud `Backlog → In progress → Review → Done`. Kasutatakse terminali ja VS Code'i.
 
-Iga projektietapp lõpeb individuaalsete refleksioonide ja ühise release'iga; release manager ning ametialased rollid vahetuvad. Versioonid on seminarides 2–5 vastavalt `v0.1.0` kuni `v0.4.0`, eksamil `v1.0.0`. AI-d kasutatakse vähemalt ühe olulise otsuse juures ning dokumenteeritakse selle kontroll ja kasu. Kursuse tulemus on põhjendatud otsuste logiga arendusprotsess; töötavat rakendust ega klikitavat prototüüpi ei nõuta.
+Iga projektietapp lõpeb individuaalsete refleksioonide ja ühise release'iga; release manager ning ametialased rollid vahetuvad. Versioonid on seminarides 2–4 vastavalt `v0.1.0` kuni `v0.3.0`. Seminari 5 tulemus läheb otse eksami release'i `v1.0.0`; `v0.4.0`-i ei tehta. AI-d kasutatakse vähemalt ühe olulise otsuse juures ning dokumenteeritakse selle kontroll ja kasu. Kursuse tulemus on põhjendatud otsuste logiga arendusprotsess; töötavat rakendust ega klikitavat prototüüpi ei nõuta.
 
 Ära lisa järgmise seminari õppesisu enneaegseks kohustuseks. Kodutöö peab põhinema õpetatud oskustel ja valmistama ette järgmise etapi. Kasuta olemasolevaid `seminarid/mallid/` malle. Tähtaegu, toimunud tegevusi ega kasutajauuringu tulemusi ei tohi välja mõelda.
 

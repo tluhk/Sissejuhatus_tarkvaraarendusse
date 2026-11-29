@@ -117,7 +117,7 @@ Valmis kasutajaprobleeme, funktsioone ega kujunduslahendusi ette ei anta. Meesko
 
 > Mis juhtub süsteemiga pärast selle loomist?
 
-Õppijad kavandavad kasutuselevõtu, toe, seire, tagasiside, hoolduse ja süsteemi lõpetamise põhimõtted. Nad koostavad lõpuesitluse jaoks release'ide ajajoone Giti ajaloo põhjal. Üliminimaalne AI-demo on vabatahtlik ja peab kontrollima konkreetset oletust.
+Õppijad eristavad release'i ja avaldamist ning analüüsivad oma lahendusele antud tagasisidet: kas viga on lahenduses või arusaamises probleemist. Tagasisidest saab Issue ja järgmise arendusringi algus. Lõpuesitluse jaoks koostavad nad release'ide ajajoone Giti ajaloo põhjal.
 
 ### Materjalid
 
@@ -125,7 +125,7 @@ Valmis kasutajaprobleeme, funktsioone ega kujunduslahendusi ette ei anta. Meesko
 - [HTML-slaidid](../seminarid/seminar_05/slides.html)
 - [Kodutöö 5](../seminarid/seminar_05/homework.md)
 
-**Release:** `v0.4.0 – Kasutuselevõtu ja arengu plaan`
+Seminaril 5 eraldi release'i ei ole. Seminari tulemus läheb otse lõplikku release'i `v1.0.0`.
 
 ## Eksam: protsessi esitlus ja mõistete test
 
@@ -133,6 +133,9 @@ Meeskond esitleb projekti release'ide ajajoonena. Iga õppija selgitab vähemalt
 
 Lisaks teeb iga õppija lühikese testi mõistete kohta, mida oleme seminarides ja kodutöödes läbinud. Test ei eelda pähe õppimist: kes on seminarides ja kodutöödes kaasa töötanud, oskab mõisteid oma sõnadega selgitada.
 
+Ettevalmistus on kodutöö 5.
+
+- [Kodutöö 5](../seminarid/seminar_05/homework.md)
 - [Eksami juhend](../seminarid/eksam-esitlus.md)
 
 **Lõplik release:** `v1.0.0 – Tarkvaraarenduse protsessi tervik`

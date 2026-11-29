@@ -10,30 +10,23 @@ Valmis rakendus ei ole nõutav. Hinnatakse arusaamist ja põhjendamist, mitte te
 
 ## Eksami eeldus
 
-Meeskonnal on GitHubis release'id `v0.1.0` kuni `v0.4.0`, otsuste logi, release notes'id ja iga õppija refleksioonid. Puuduv või lõpetamata osa tuleb teha nähtavaks; seda ei tohi esitluses valmis tööna näidata.
+Meeskonnal on GitHubis release'id `v0.1.0` kuni `v0.3.0`, otsuste logi, release notes'id ja iga õppija refleksioonid. Release'i `v0.4.0` ei tehta: seminari 5 tulemus läheb otse release'i `v1.0.0`. Puuduv või lõpetamata osa tuleb teha nähtavaks; seda ei tohi esitluses valmis tööna näidata.
 
-## Lõplik release `v1.0.0`
+## Ettevalmistus ja lõplik release `v1.0.0`
 
-Enne esitlust:
-
-1. vaadake läbi kõik olulised otsused ja nende ajalugu;
-2. parandage vastuolud või märkige need teadlikult avatuks;
-3. lõpetage `releases/ajajoon.md`;
-4. lisage `releases/v1.0.0.md`;
-5. ühendage üle vaadatud PR-id;
-6. looge tag `v1.0.0` ja GitHub Release pealkirjaga `Tarkvaraarenduse protsessi tervik`.
+Ettevalmistus on [kodutöö 5](seminar_05/homework.md): seminari 5 harjutus, ajajoon, järeldused, esitlus, release `v1.0.0` ja lõpprefleksioon. Siin on kirjas eksami korraldus ja hindamine.
 
 Release ei tähenda, et kavandatud süsteem on valmis. See fikseerib kursusel dokumenteeritud arendusprotsessi terviku.
 
 ## Esitluse struktuur
 
-1. **Probleem ja algne arusaam** – kelle probleem, millises olukorras ja millise mõjuga?
-2. **`v0.1.0`** – mida kontrolliti ja mida tõend muutis?
-3. **`v0.2.0`** – kuidas valiti tööviis ja süsteemi kontseptsioon ning millistele kasutajavajadustele see vastab?
-4. **`v0.3.0`** – millised kvaliteedi- ja riskivalikud muutsid kavandit?
-5. **`v0.4.0`** – kuidas süsteem kasutusele jõuaks, areneks ja lõpeks?
-6. **AI kasutamine** – millise otsuse juures, kuidas kontrolliti ja mis oli tegelik kasu?
-7. **Tervik** – mida meeskond nüüd tarkvaraarendusest teisiti mõistab?
+1. **Probleem:** kelle oma, millises olukorras ja millise mõjuga?
+2. **Kuidas arusaam muutus:** ajajoon release'ide kaupa:
+   - **`v0.1.0`** – mida kontrolliti ja mida tõend muutis?
+   - **`v0.2.0`** – kuidas valiti tööviis ja süsteemi kontseptsioon ning millistele kasutajavajadustele see vastab?
+   - **`v0.3.0`** – millised kvaliteedi- ja riskivalikud muutsid kavandit?
+   - **`v1.0.0`** – mida näitas tagasiside: kas viga oli lahenduses või arusaamises ja millest algaks järgmine ring?
+3. **Mida õppisime:** vähemalt üks muutunud otsus, AI kasutamise juhtum ja see, mida meeskond nüüd tarkvaraarendusest teisiti mõistab.
 
 Ebaolulistest commit'idest ja väikestest muudatustest võib üle hüpata. Vähemalt ühe muutunud või tagasi võetud otsuse käsitlemine on oluline.
 

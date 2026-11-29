@@ -53,8 +53,7 @@ Seminarides 2–5 töötab iga tiim ühes GitHubi repositooriumis. Issue on GitH
 | Seminar 2 | `v0.1.0` |
 | Seminar 3 | `v0.2.0` |
 | Seminar 4 | `v0.3.0` |
-| Seminar 5 | `v0.4.0` |
-| Eksam | `v1.0.0` |
+| Seminar 5 ja eksam | `v1.0.0` |
 
 ## Kui tekib merge-konflikt
 
