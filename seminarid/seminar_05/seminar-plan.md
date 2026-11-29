@@ -12,11 +12,14 @@ Release ja tag ei ole uued teemad, neid on tehtud seminarist 2 alates. Uus on se
 
 Tiim näeb oma lahenduse peal, kuidas tagasisidest saab järgmise versiooni töö: kas lahendust parandatakse või tuleb probleem uuesti läbi uurida.
 
-## Tulemus: release `v0.4.0`
+## Tulemus
 
-- **Tagasiside analüüs:** seminari harjutuse vastused failis `decisions/005-kasutuselevott-ja-areng.md`.
+Seminaris:
+
+- **Tagasiside analüüs:** harjutuse vastused failis `decisions/005-kasutuselevott-ja-areng.md`.
 - **Järgmine ring:** tagasisidest tulnud Issue koos hinnangu ja mõõdikuga.
-- **Ajajoon:** release'ide `v0.1.0`–`v0.4.0` ajajoon failis `releases/ajajoon.md` eksami jaoks. Tehakse kodutöös.
+
+Kodutöös: eksamiesitluse ettevalmistus, vt osa „Kodutöö 5”.
 
 ## Seminari sammud
 
@@ -25,8 +28,8 @@ Tiim näeb oma lahenduse peal, kuidas tagasisidest saab järgmise versiooni tö�
 3. Teooria: tagasiside, väljund, tulemus ja mõju, mõõdik, mis aitab otsustada.
 4. Teooria: järgmine ring. Tagasisidest saab Issue ja Issue'st järgmine versioon.
 5. Harjutus „Tagasiside tuli, mis nüüd?”.
-6. Giti demo: `git tag` ja `git log --merges`.
-7. Kodutöö 5, release `v0.4.0` ja eksam.
+6. Ajajoon: release notes'ist esitluseni.
+7. Kodutöö 5 ja eksam.
 
 ## Projectsi tahvlist vaatame
 
@@ -76,9 +79,25 @@ Kaardid on väljamõeldud ja tehtud iga tiimi lahenduse järgi. Osa viib parandu
 3. Issue „Uues seadmes küsi kursust avavaates kohe”, hinnang 2 h. Otsus 005 viitab otsusele 003.
 4. Mõõdik: vale kursuse kohta tulnud kirjade arv. Kui see ei vähene, vaatame kompromissi uuesti üle.
 
-## Giti demo
+## Ajajoon: release notes'ist esitluseni
 
-Õpetaja näitab tiimi repo näitel:
+Umbes 15 minutit. Tiimid pole ajajoont kunagi teinud ega näinud. Õpetaja näitab näidise abil, kuidas release notes'ist saab ajajoone rea ja ajajoonest esitlus.
+
+**Toormaterjal on olemas.** Iga tiimi release notes'is on osad „Olulisemad otsused” ja „Mis muutus pärast eelmist release'i?”.
+
+**Mall** `releases/ajajoon.md`. Iga release'i kohta kolm rida:
+
+```markdown
+## v0.1.0 – Probleem sõnastatud
+
+- **Mida arvasime:** ...
+- **Mis muutis arusaama:** tõend, risk või tagasiside
+- **Mida otsustasime:** link otsusele
+```
+
+**Näidis:** täidetud ajajoon väljamõeldud tiimi kohta, näiteks repo `tiim-demo-tunniplaan` põhjal.
+
+**Giti käsud** näitavad, mis kahe versiooni vahel muutus:
 
 ```bash
 git switch main
@@ -88,11 +107,32 @@ git log --oneline --merges v0.1.0..v0.2.0        # ainult ühendatud PR-id
 git log --oneline v0.1.0..v0.2.0 -- decisions/   # ainult otsuste muudatused
 ```
 
-Ilma `--merges` võtmeta oli tiimi 02 repos kahe versiooni vahel 54 commit'i, sellega 18 rida. Ajajoone koostab tiim kodutöös.
+Ilma `--merges` võtmeta oli tiimi 02 repos kahe versiooni vahel 54 commit'i, sellega 18 rida.
+
+**Esitluse struktuur:**
+
+1. Probleem: kelle oma ja millises olukorras.
+2. Kuidas arusaam muutus: ajajoon, vähemalt üks muutunud otsus.
+3. Mida õppisime: mida tiim nüüd tarkvaraarendusest teisiti mõistab.
+
+## Kodutöö 5: eksamiesitluse ettevalmistus
+
+Tähtaeg 17.12.2026. Tiim esitleb oma tööd, järeldusi ja õpitut release'ide ajajoonena.
+
+1. **Seminari harjutus lõpuni.** Tagasiside analüüs ja Issue failis `decisions/005-kasutuselevott-ja-areng.md`. See on tiimi viimane otsus.
+2. **Ajajoon** `releases/ajajoon.md` malli järgi.
+3. **Järeldused ja õpitu.** Vähemalt üks muutunud otsus ja üks AI kasutamise juhtum koos kontrolliga.
+4. **Esitlus.** Iga õppija valib release'i või otsuse, mida ta esitleb.
+5. **Release `v1.0.0`.**
+
+Iga õppija: oma osa esitlusest, PR ja ülevaatus ning lõpprefleksioon.
 
 ## Lahtised küsimused
 
 - **Aeg.** Seminar on 3.12.2026 ja eksam 17.12.2026, mõlemad 14.15–17.30. Kodutöö 5 ja eksami ettevalmistus jäävad samasse kahte nädalasse. Kas kodutöö 5 maht väheneb või ühendatakse `v0.4.0` ja `v1.0.0`?
 - **Ruum.** Tunniplaanis pole 3.12 ja 17.12 ruumi märgitud.
+- **`v0.4.0`.** Kas jääb ära ja seminari tulemus läheb otse `v1.0.0` sisse? Eksamijuhend eeldab praegu release'e kuni `v0.4.0`.
+- **Kodutöö ja eksamijuhend.** Kas ühendada üheks juhendiks?
+- **Hindamine.** Kas kodutöö 5 hinnatakse eraldi 100 punktiga või eksami osana (40/25/15/20)?
 - **Tiim 06.** Repos on ainult README, release'e ega tag'e pole.
 - **Andmeallikas.** Kolledži tunniplaanil on CSV- ja iCal-eksport. Kas näidata seda tiimidele seminari 4 kontrollimata eelduse vastusena?
