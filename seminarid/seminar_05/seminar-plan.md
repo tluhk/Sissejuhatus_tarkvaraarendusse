@@ -127,7 +127,7 @@ Kodutöö 5 ja eksamijuhend on üks juhend. Viimane kohtumine on 17.12.2026. Tii
 
 Iga õppija: oma osa esitlusest, PR ja ülevaatus ning lõpprefleksioon.
 
-**Hindamine** käib nagu varasemates kodutöödes: sisukus, osavõtt, commit'id ja refleksioon.
+**Hindamine** käib nagu varasemates kodutöödes: sisukus, osavõtt, commit'id ja refleksioon. Commit'id on osavõtu märk: nende põhjal on näha, kui palju keegi panustas. Sisuta commit'id, mis on tehtud ainult arvu pärast, ei loe.
 
 ## Kokkulepitud muudatused teistes failides
 
