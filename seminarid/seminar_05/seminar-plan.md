@@ -115,9 +115,9 @@ Ilma `--merges` võtmeta oli tiimi 02 repos kahe versiooni vahel 54 commit'i, se
 2. Kuidas arusaam muutus: ajajoon, vähemalt üks muutunud otsus.
 3. Mida õppisime: mida tiim nüüd tarkvaraarendusest teisiti mõistab.
 
-## Kodutöö 5: eksamiesitluse ettevalmistus
+## Kodutöö 5: juhend viimaseks seminariks
 
-Tähtaeg 17.12.2026. Tiim esitleb oma tööd, järeldusi ja õpitut release'ide ajajoonena.
+Kodutöö 5 ja eksamijuhend on üks juhend. Viimane kohtumine on 17.12.2026. Tiim esitleb oma tööd, järeldusi ja õpitut release'ide ajajoonena. Release'i `v0.4.0` ei tehta: seminari 5 tulemus läheb otse release'i `v1.0.0`.
 
 1. **Seminari harjutus lõpuni.** Tagasiside analüüs ja Issue failis `decisions/005-kasutuselevott-ja-areng.md`. See on tiimi viimane otsus.
 2. **Ajajoon** `releases/ajajoon.md` malli järgi.
@@ -127,12 +127,18 @@ Tähtaeg 17.12.2026. Tiim esitleb oma tööd, järeldusi ja õpitut release'ide 
 
 Iga õppija: oma osa esitlusest, PR ja ülevaatus ning lõpprefleksioon.
 
+**Hindamine** käib nagu varasemates kodutöödes: sisukus, osavõtt, commit'id ja refleksioon.
+
+## Kokkulepitud muudatused teistes failides
+
+Teeme pärast töökava kinnitamist:
+
+- `seminarid/eksam-esitlus.md`: eeldus „release'id `v0.1.0` kuni `v0.4.0`” muutub kujule „`v0.1.0` kuni `v0.3.0`”, juhend ühendatakse kodutööga 5.
+- `docs/kursuseprogramm.md`: seminari 5 kirjeldus ja release `v0.4.0` eemaldatakse.
+- `handbook/05-deployment-and-evolution/`: lisandub järgmise ringi osa, avaldamine eristatakse release'ist.
+
 ## Lahtised küsimused
 
-- **Aeg.** Seminar on 3.12.2026 ja eksam 17.12.2026, mõlemad 14.15–17.30. Kodutöö 5 ja eksami ettevalmistus jäävad samasse kahte nädalasse. Kas kodutöö 5 maht väheneb või ühendatakse `v0.4.0` ja `v1.0.0`?
 - **Ruum.** Tunniplaanis pole 3.12 ja 17.12 ruumi märgitud.
-- **`v0.4.0`.** Kas jääb ära ja seminari tulemus läheb otse `v1.0.0` sisse? Eksamijuhend eeldab praegu release'e kuni `v0.4.0`.
-- **Kodutöö ja eksamijuhend.** Kas ühendada üheks juhendiks?
-- **Hindamine.** Kas kodutöö 5 hinnatakse eraldi 100 punktiga või eksami osana (40/25/15/20)?
 - **Tiim 06.** Repos on ainult README, release'e ega tag'e pole.
 - **Andmeallikas.** Kolledži tunniplaanil on CSV- ja iCal-eksport. Kas näidata seda tiimidele seminari 4 kontrollimata eelduse vastusena?
