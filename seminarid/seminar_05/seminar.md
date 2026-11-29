@@ -1,4 +1,4 @@
-# Seminar 5: kasutuselevõtt, käitus ja areng
+# Seminar 5: avaldamine, tagasiside ja järgmine ring
 
 Meeskonna ühine GitHubi töövoog on kirjas [projekti töökorralduse juhendis](../../docs/projekti-tookorraldus.md).
 
@@ -6,156 +6,130 @@ Meeskonna ühine GitHubi töövoog on kirjas [projekti töökorralduse juhendis]
 
 Seminari lõpuks õppija:
 
-- mõistab, et tarkvaraarendus jätkub pärast esimest kasutuselevõttu;
-- kavandab kasutuselevõtu, toe, tagasiside ja seire põhimõtted;
+- teab, mis vahe on release'il ja avaldamisel;
+- teab, milleks on keskkonnad ja tagasipööramine;
 - eristab väljundit, tulemust ja mõju;
-- mõistab hoolduse, tehnilise võla ja süsteemi lõpetamise rolli;
-- koostab release'ide ajajoone ning valmistub protsessi esitama;
-- hindab, kas minimaalne AI abil tehtud demonstratsioon loob õppimisele väärtust.
+- otsustab tagasiside põhjal, kas lahendust parandada või probleem uuesti läbi uurida;
+- teab, kuidas koostada release'idest ajajoon ja sellest esitlus.
 
 ## Põhiküsimus
 
 > Mis juhtub süsteemiga pärast selle loomist?
 
-## Kogu kursuse teekond ja meie koht
+## Kus me oleme
 
-Kursusel vaatame tarkvaraarendust tervikuna:
+Seminaris 1 nägime tarkvaraarenduse elutsükli kaheksat etappi:
 
-```text
-Probleem
-  ↓
-Kasutajate ja vajaduste uurimine
-  ↓
-Nõuete kirjeldamine
-  ↓
-Töö planeerimine
-  ↓
-Lahenduse disainimine
-  ↓
-Arendamine
-  ↓
-Testimine ja tagasiside
-  ↓
-Avaldamine ja hooldus  ← seminar 5: oleme siin
+1. probleem ja vajadused – seminar 2;
+2. planeerimine ja nõuded – seminar 3;
+3. disain – seminar 3;
+4. arendamine – seminar 4;
+5. testimine – seminar 4;
+6. **avaldamine – seminar 5;**
+7. **kasutamine ja hooldus – seminar 5;**
+8. **tagasiside ja järgmine ring – seminar 5.**
+
+Seni tegime kõik, mis käib enne, kui kasutaja lahendust näeb. Täna vaatame, mis saab edasi. Päris süsteemi meil pole, seega mõtleme selle läbi, nagu seminaris 4 testisime kavandit, mitte koodi.
+
+17.12 on viimane kohtumine. Seal esitleb iga tiim oma teekonda release'ide ajajoonena.
+
+## Avaldamine
+
+**Release** fikseerib versiooni: mis on valmis ja mis muutus. Kasutajani see midagi ei vii.
+
+**Avaldamine** ehk **kasutuselevõtt** (*deployment*) viib versiooni sinna, kus päris kasutajad seda kasutavad. Enne seda proovitakse muudatust **testkeskkonnas**, kus päris kasutajad seda ei näe. Kui uus versioon teeb toodangus asja katki, tehakse **tagasipööramine**: taastatakse eelmine töötav versioon.
+
+Loe edasi: [Avaldamine ja hooldus](../../handbook/05-deployment-and-evolution/01-deployment-and-operations.md)
+
+## Tagasiside
+
+Alles kasutuses selgub, kas lahendus aitab. Selleks tuleb eristada kolme asja:
+
+- **väljund:** mida tegime, näiteks järgmise loengu vaade;
+- **tulemus:** mida inimene saab nüüd teisiti teha, näiteks leiab loengu 10 sekundiga;
+- **mõju:** kas algne probleem vähenes, näiteks valesse ruumi minejaid on vähem.
+
+Hea mõõdik aitab otsustada, mida edasi teha. Külastuste arv seda ei tee.
+
+Loe edasi: [Tagasiside ja järgmine ring](../../handbook/05-deployment-and-evolution/02-feedback-and-evolution.md)
+
+## Järgmine ring
+
+Iga olulise tagasiside puhul küsi: **kas viga on lahenduses või meie arusaamises probleemist?**
+
+- Lahendus ei tee seda, mida pidi → **parandus**.
+- Lahendus töötab, aga probleem ei kao → **uus uurimine**, nagu seminaris 2.
+
+Mõlemal juhul saab tagasisidest Issue, see läheb backlog'i ja sellest saab järgmine versioon. Elutsükkel on ring, mitte sirge joon.
+
+## Harjutus: „Tagasiside tuli, mis nüüd?”
+
+**Mõte:** kujutage ette, et teie lahendus on kuu aega kasutusel olnud ja kasutajatelt tuli tagasiside. Teie otsustate, mida sellega teha.
+
+**Kes:** kogu tiim koos, üks arvuti tiimi kohta. Vastutab tooteomanik, väiksemas tiimis projektijuht.
+
+**Aeg:** umbes 35 minutit.
+
+### Mida teete
+
+1. Õpetaja annab tiimile **kaardi**. Sellel on väljamõeldud tagasiside teie enda lahenduse kohta.
+2. Lugege kaart koos läbi ja vastake allolevale neljale küsimusele.
+3. Kirjutage vastused tiimi repos faili `decisions/005-kasutuselevott-ja-areng.md`.
+4. Looge tiimi repos Issue, mis tuleb vastusest 3.
+5. Lõpus ütleb iga tiim klassile kahe lausega, mis oli tagasiside ja mida otsustasite.
+
+### Neli küsimust
+
+1. **Mida tagasiside ütleb?** Mis on valmis tehtud ja mis kasutaja jaoks siiski ei muutunud?
+2. **Kus on viga?** Vali üks:
+   - lahendus ei tee seda, mida pidi → **parandame lahendust**;
+   - lahendus töötab, aga probleem ei kao → **uurime probleemi uuesti**.
+3. **Mida teeme?** Kirjuta Issue: pealkiri ja ajahinnang tundides.
+4. **Kuidas näeme, et see aitas?** Kirjuta üks mõõdik. Mõõdik peab aitama otsustada, näiteks „mitu kaebust tuleb nädalas”, mitte „mitu korda lehte avati”.
+
+### Näide (väljamõeldud)
+
+**Kaart:** *Kuu aega pärast avaldamist sai tugi 6 kirja: tunniplaan näitab vale kursuse päevi.*
+
+1. **Mida tagasiside ütleb?** Uus avavaade on valmis. Aga kui tudeng avab tunniplaani uues telefonis, pole tema kursus valitud ja ta näeb võõraid päevi.
+2. **Kus on viga?** Lahenduses. Kursuse valik salvestub ainult brauserisse, uues telefonis seda pole.
+3. **Mida teeme?** Issue „Uues seadmes küsi kursust avavaates kohe”, hinnang 2 h.
+4. **Kuidas näeme, et see aitas?** Vale kursuse kohta tulnud kirjade arv. Kui see ei vähene, otsime teise lahenduse.
+
+**Valmis, kui:** failis on nelja küsimuse vastused ja Issue on tiimi repos olemas.
+
+## Ajajoon ja esitlus
+
+17.12 esitlete oma teekonda. Ajajoon näitab, kuidas tiimi arusaam muutus. Toormaterjal on teie release notes'is: osad „Olulisemad otsused” ja „Mis muutus pärast eelmist release'i?”.
+
+Fail `releases/ajajoon.md`, iga release'i kohta kolm rida:
+
+```markdown
+## v0.1.0 – Probleem sõnastatud
+
+- **Mida arvasime:** ...
+- **Mis muutis arusaama:** tõend, risk või tagasiside
+- **Mida otsustasime:** link otsusele
 ```
 
-Seminaris 5 käsitleme kasutuselevõttu, tagasisidet, hooldust ja süsteemi lõpetamist.
-
-- seminar 1: suur pilt ja töövahendite seadistamine;
-- seminar 2: kliendisoovist arendusülesandeni;
-- seminar 3: rollid, tööviisi valik ja süsteemi kontseptsioon;
-- seminar 4: kvaliteet, riskid ja vastutus;
-- seminar 5: kasutuselevõtt, tagasiside ja hooldus;
-- eksam: dokumenteeritud protsessi esitlus release'ide ajajoonena.
-
-Projekti tulemus on dokumenteeritud arendusprotsess ja otsuste logi; töötavat rakendust ega klikitavat prototüüpi ei nõuta.
-
-## Release ei ole finiš
-
-Kasutuselevõtt muudab süsteemi päris keskkonna osaks. Siis ilmnevad uued vajadused, kasutusmustrid, vead ja kõrvalmõjud. Keegi peab süsteemi jälgima, toetama, parandama, uuendama ning lõpuks ka sulgema või asendama.
-
-## Väljund, tulemus ja mõju
-
-- **Väljund:** mida me valmis tegime või avaldasime?
-- **Tulemus:** mida inimene saab nüüd teisiti teha?
-- **Mõju:** kuidas muutub algne probleem pikema aja jooksul?
-
-Funktsiooni valmimine ei tõesta, et probleem vähenes. Mõju kontrollimiseks on vaja lähtetaset, sobivat märki ja tagasisidet.
-
-## Kasutuselevõtu otsused
-
-Kavandage vähemalt:
-
-- kes ja millal alustab kasutamist;
-- kuidas kasutajad muudatusest teada saavad;
-- millist juhendamist või tuge nad vajavad;
-- kas kasutuselevõtt toimub korraga või sammhaaval;
-- kuidas märgatakse probleeme;
-- millal muudatus peatatakse või pööratakse tagasi;
-- kes otsustab järgmise versiooni sisu.
-
-## Seire ja tagasiside
-
-Hea mõõdik aitab teha otsuse. Pelk külastuste arv võib olla edevusmõõdik, kui see ei näita, kas inimene saavutas eesmärgi.
-
-Ühendage:
-
-- süsteemi tehniline seis;
-- kasutaja edukus ja takistused;
-- toe pöördumised;
-- turbe- ja privaatsusjuhtumid;
-- mõju algsele probleemile.
-
-## Pärisprojekti peegel: elava teenuse uuesti uurimine
-
-Ühendkuningriigi justiitsvaldkonna digimeeskond kirjeldas 2026. aastal, miks juba toimiva teenuse juurde tagasi mindi: kasutajate ja töökorralduse vajadused muutuvad ning vana arusaam ei pruugi enam kehtida. Uus discovery aitas teenust vaadata tervikuna, mitte ainult parandada üksikuid ekraane.
-
-Arutage:
-
-1. Milline teie probleemi või kasutuskonteksti osa võib aasta jooksul muutuda?
-2. Milline tagasiside ütleks, et lahendus enam ei sobi?
-3. Millal tuleks süsteemi parandamise asemel selle eesmärk uuesti läbi mõelda?
-
-Allikas: [What we learned from revisiting a live service](https://mojdigital.blog.gov.uk/2026/03/18/what-we-learned-from-revisiting-a-live-service/)
-
-## Hooldus, tehniline võlg ja lõpetamine
-
-Tehniline võlg on teadlikult või teadmatusest tulevikku lükatud töö, mis muudab järgmised muudatused raskemaks või riskantsemaks. Kõik otseteed pole valed, kuid nende hind ja tagasimaksmise vajadus peavad olema nähtavad.
-
-Ka süsteemi sulgemine on arendusotsus. Tuleb läbi mõelda andmete säilitamine või kustutamine, kasutajate teavitamine, asendusteenus, lepingud ja sõltuvused.
-
-## Vabatahtlik üliminimaalne AI-demo
-
-Demo võib aidata kontrollida üht olulist oletust, kui see mahub väga väikesesse ajapiiri. See ei ole kohustuslik ega asenda süsteemi kontseptsiooni.
-
-Enne alustamist vastake:
-
-- millist oletust demo kontrollib;
-- kellelt ja millist tagasisidet vajate;
-- mis on maksimaalne ajakulu;
-- millal töö katkestate;
-- kuidas kontrollite AI väljundit.
-
-Kui demo tekitab palju parandamist vajavat või ebaolulist materjali, on see tulemus, mida tuleb ausalt hinnata.
-
-## Release'ide ajajoon
-
-Koostage lugu olulistest muutustest:
-
-```text
-v0.1.0 probleem
-   ↓ uus tõend
-v0.2.0 tööviis ja kontseptsioon
-   ↓ risk või kompromiss
-v0.3.0 kvaliteedi- ja riskiplaan
-   ↓ kasutuselevõtu küsimused
-v0.4.0 kasutuselevõtu ja arengu plaan
-   ↓ süntees
-v1.0.0 dokumenteeritud protsess
-```
-
-Alustage Giti ajaloost. Käsk `git tag` näitab versioone ja `git log --oneline` kahe versiooni vahel tehtud commit'e:
+Mis kahe versiooni vahel muutus, näed terminalis:
 
 ```bash
 git switch main
-git pull --ff-only
-git tag
-git log --oneline v0.1.0..v0.2.0
+git pull
+git tag                                          # kõik versioonid
+git log --oneline --merges v0.1.0..v0.2.0        # ühendatud PR-id
+git log --oneline v0.1.0..v0.2.0 -- decisions/   # otsuste muudatused
 ```
 
-Ajajoon ei pea kordama iga commit'i. Valige otsused, mis näitavad arusaama muutumist.
+Esitlusel on kolm osa:
 
-## Seminari praktiline töö
+1. **Probleem:** kelle oma ja millises olukorras?
+2. **Kuidas arusaam muutus:** ajajoon, vähemalt üks muutunud otsus.
+3. **Mida õppisime:** mida tiim nüüd tarkvaraarendusest teisiti mõistab.
 
-1. Alustage GitHub Projectsi tahvlist: mis jäi pooleli ja kuidas ajahinnangud pidasid? Vaadake üle `v0.3.0`, vahetage rollid ja uuendage backlog'i.
-2. Koostage kasutuselevõtu, toe ja tagasipööramise plaan.
-3. Valige 3–5 märki, mis näitavad kasutaja tulemust, süsteemi seisundit ja mõju.
-4. Kirjeldage hoolduse omanik ning üks võimalik lõpetamise olukord.
-5. Otsustage põhjendatult, kas minimaalne demo annaks vajalikku tõendit.
-6. Alustage release'ide ajajoont Giti ajaloo põhjal.
-7. Looge `decisions/005-kasutuselevott-ja-areng.md`.
+Loe edasi: [Giti oskus: tag ja ajajoon](../../handbook/05-deployment-and-evolution/03-git-tag-and-timeline.md)
 
-## Kodutöö ja release
+## Kodutöö
 
-[Kodutöö 5: release `v0.4.0`](homework.md)
-
+[Kodutöö 5 ja esitluse juhend](homework.md)
