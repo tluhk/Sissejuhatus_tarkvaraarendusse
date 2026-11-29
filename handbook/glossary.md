@@ -13,7 +13,7 @@ Kursuse põhimõisted tähestiku järjekorras. Iga mõiste juures on link lehele
 | **API** | Kokkulepitud viis, kuidas üks programm küsib teiselt andmeid või teenust. | [Arhitektuuri põhimõisted](03-team-and-system/05-architecture-basics.md) |
 | **Arenduskeskkond** | Tööriistade, programmide ja seadistuste kogum, millega tarkvara arendatakse. | [Arenduskeskkond](01-big-picture-and-tools/06-dev-environment.md) |
 | **Backlog** | Järjestatud nimekiri töödest, mida meeskond peab tegema. | [Backlog](03-team-and-system/03-backlog.md) |
-| **CI/CD** | Pidev integreerimine ja tarnimine: iga muudatuse järel käivituvad automaatselt testid ja avaldamine. | [Kasutuselevõtt ja käitus](05-deployment-and-evolution/01-deployment-and-operations.md) |
+| **CI/CD** | Pidev integreerimine ja tarnimine: iga muudatuse järel käivituvad automaatselt testid ja avaldamine. | [Avaldamine ja hooldus](05-deployment-and-evolution/01-deployment-and-operations.md) |
 | **Clone** | Kaugrepositooriumi koopia loomine oma arvutisse. | [Git ja GitHub](01-big-picture-and-tools/04-git-and-github.md) |
 | **Commit** | Salvestatud ja selgitusega muudatuste komplekt Giti ajaloos. | [Giti oskus: esimene commit](01-big-picture-and-tools/07-git-first-commit.md) |
 | **Discovery** | Probleemi ja kasutajate uurimine enne ehitamist. Tulemus on otsus: jätkata, muuta suunda või loobuda. | [Probleemi uurimine](02-from-request-to-task/01-problem-discovery.md) |
@@ -41,8 +41,9 @@ Kursuse põhimõisted tähestiku järjekorras. Iga mõiste juures on link lehele
 | **Kanban** | Töö korraldamise viis, kus kaardid liiguvad tahvlil veergude kaupa ja pooleliolevate tööde hulk on piiratud. | [Kanban ja ajahinnang](02-from-request-to-task/06-kanban-and-estimates.md) |
 | **Kasutaja teekond** | Kirjeldus, kuidas kasutaja samm-sammult oma eesmärgini jõuab. | [Kasutajalood ja nõuded](03-team-and-system/02-user-stories-and-requirements.md) |
 | **Kasutajalugu** | „[Kasutaja]na soovin [tegevust], et [väärtus].” Kirjeldab vajadust kasutaja vaatest. | [Kasutajalood ja nõuded](03-team-and-system/02-user-stories-and-requirements.md) |
-| **Kasutuselevõtt** (*deployment*) | Süsteemi tegemine päris kasutajatele kättesaadavaks. | [Kasutuselevõtt ja käitus](05-deployment-and-evolution/01-deployment-and-operations.md) |
+| **Kasutuselevõtt** ehk **avaldamine** (*deployment*) | Versiooni viimine sinna, kus päris kasutajad seda kasutavad. Erineb release'ist, mis ainult fikseerib versiooni. | [Avaldamine ja hooldus](05-deployment-and-evolution/01-deployment-and-operations.md) |
 | **Kaugrepositoorium** (*remote*) | Repo koopia serveris, näiteks GitHubis, mille kaudu meeskond tööd jagab. | [Git ja GitHub](01-big-picture-and-tools/04-git-and-github.md) |
+| **Keskkond** | Koht, kus tarkvara töötab: arenduskeskkond, testkeskkond või toodang päris kasutajatega. | [Avaldamine ja hooldus](05-deployment-and-evolution/01-deployment-and-operations.md) |
 | **Kompromiss** | Teadlik valik, kus ühe omaduse kasuks loobutakse teisest. | [Süsteemi kontseptsioon](03-team-and-system/04-system-concept.md) |
 | **Kontrolltingimus** (*acceptance criterion*) | Mille järgi saab kontrollida, kas kasutajaloo vajadus on täidetud. | [Kasutajalood ja nõuded](03-team-and-system/02-user-stories-and-requirements.md) |
 | **Koodi ülevaatus** (*code review*) | Kaaslane loeb muudatuse enne ühendamist läbi ja annab tagasisidet. | [Vea silumine ja koodi ülevaatus](04-quality-and-risk/03-debugging-and-code-review.md) |
@@ -79,19 +80,20 @@ Kursuse põhimõisted tähestiku järjekorras. Iga mõiste juures on link lehele
 |---|---|---|
 | **Scrum** | Agiilne raamistik, kus töö käib lühikeste sprintidena kindlate sündmuste ja vastutustega. | [Tööviisid](03-team-and-system/01-ways-of-working.md) |
 | **SDLC** | Tarkvaraarenduse elutsükkel (*Software Development Life Cycle*): tegevused probleemist hoolduseni. | [Tarkvaraarenduse elutsükkel ja AI](01-big-picture-and-tools/02-sdlc-and-ai.md) |
-| **Seire** (*monitoring*) | Süsteemi pidev jälgimine, et probleemid märgataks varakult. | [Kasutuselevõtt ja käitus](05-deployment-and-evolution/01-deployment-and-operations.md) |
+| **Seire** (*monitoring*) | Süsteemi pidev jälgimine, et probleemid märgataks varakult. | [Avaldamine ja hooldus](05-deployment-and-evolution/01-deployment-and-operations.md) |
 | **Semantiline versioonimine** | Versiooninumber kujul `MAJOR.MINOR.PATCH`. | [Giti oskus: pull ja release](02-from-request-to-task/07-git-pull-and-release.md) |
 | **Silumine** (*debugging*) | Vea põhjuse otsimine ja parandamine. | [Vea silumine ja koodi ülevaatus](04-quality-and-risk/03-debugging-and-code-review.md) |
 | **Süsteemi kontseptsioon** | Lühike kirjeldus, mis süsteem see on, kellele ja kuidas see põhimõtteliselt töötab. | [Süsteemi kontseptsioon](03-team-and-system/04-system-concept.md) |
 | **Süsteemi piir** | Mis on süsteemi sees ja mis jääb välja. | [Süsteemi kontseptsioon](03-team-and-system/04-system-concept.md) |
 | **Tag** | Nimi, mis on kinnitatud ühele kindlale commit'ile, näiteks `v0.1.0`. | [Giti oskus: tag ja ajajoon](05-deployment-and-evolution/03-git-tag-and-timeline.md) |
+| **Tagasipööramine** (*rollback*) | Eelmise töötava versiooni taastamine, kui uus versioon teeb asja katki. | [Avaldamine ja hooldus](05-deployment-and-evolution/01-deployment-and-operations.md) |
 | **Tarkvara** | Programmid koos andmete, seadistuste ja dokumentatsiooniga, mis panevad riistvara tööle. | [Tarkvara ja tarkvaraarendus](01-big-picture-and-tools/01-software.md) |
 | **Tarkvaraarendus** | Protsess probleemi uurimisest kuni hoolduseni. Ei võrdu programmeerimisega. | [Tarkvara ja tarkvaraarendus](01-big-picture-and-tools/01-software.md) |
 | **Tehniline võlg** | Kiirlahendus, mis tuleb hiljem ümber teha ja teeb seni järgmised muudatused raskemaks. | [Koodi kvaliteet](04-quality-and-risk/05-code-quality.md) |
 | **Terminal** | Aken, kuhu kirjutad tekstikäske ja näed nende väljundit. | [IDE ja terminal](01-big-picture-and-tools/03-ide-and-terminal.md) |
 | **Testjuhtum** | Kirjeldab, kuidas kontrolltingimust kontrollida: eeldused, sammud ja oodatud tulemus. | [Testjuhtum](04-quality-and-risk/02-test-cases.md) |
 | **Tõend** | Juhtum, vaatlus või kontrollitav allikas, mis toetab väidet. | [Probleemi uurimine](02-from-request-to-task/01-problem-discovery.md) |
-| **Väljund, tulemus, mõju** | Mida tegime; mida inimene saab nüüd teisiti teha; kuidas algne probleem muutus. | [Tagasiside ja areng](05-deployment-and-evolution/02-feedback-and-evolution.md) |
+| **Väljund, tulemus, mõju** | Mida tegime; mida inimene saab nüüd teisiti teha; kuidas algne probleem muutus. | [Tagasiside ja järgmine ring](05-deployment-and-evolution/02-feedback-and-evolution.md) |
 | **Versioonihaldus** | Iga muudatuse salvestamine koos autori, aja ja selgitusega. | [Git ja GitHub](01-big-picture-and-tools/04-git-and-github.md) |
 | **Viga** (*bug*) | Olukord, kus süsteem käitub teisiti, kui oodati. | [Vea silumine ja koodi ülevaatus](04-quality-and-risk/03-debugging-and-code-review.md) |
 | **Waterfall** | Kosemudel: etapid järgnevad üksteisele. | [Tarkvaraarenduse elutsükkel ja AI](01-big-picture-and-tools/02-sdlc-and-ai.md) |

@@ -76,15 +76,15 @@ Põhiküsimus: kuidas me teame, et kavand on piisavalt hea, ja mis võib meid al
 | [Koodi kvaliteet](04-quality-and-risk/05-code-quality.md) | Loetavus, kokkulepped, linter, tehniline võlg | Iseseisev |
 | [Giti oskus: ajalugu ja tagasivõtmine](04-quality-and-risk/06-git-history.md) | `git log`, `git diff`, `git restore` | Seminaris |
 
-### [5. Kasutuselevõtt, käitus ja areng](05-deployment-and-evolution/README.md)
+### [5. Avaldamine, tagasiside ja järgmine ring](05-deployment-and-evolution/README.md)
 
-Põhiküsimus: mis juhtub süsteemiga pärast selle loomist? *Mustand: võib pärast seminari 5 esimest läbiviimist muutuda.*
+Põhiküsimus: mis juhtub süsteemiga pärast selle loomist?
 
 | Leht | Sisu | Märge |
 |---|---|---|
-| [Kasutuselevõtt ja käitus](05-deployment-and-evolution/01-deployment-and-operations.md) | Keskkonnad, CI/CD, kasutuselevõtu otsused, seire, hooldus, süsteemi lõpetamine | Seminaris |
-| [Tagasiside ja areng](05-deployment-and-evolution/02-feedback-and-evolution.md) | Väljund, tulemus ja mõju; mõõdikud; tagasiside; uuesti uurimine; demo | Seminaris |
-| [Giti oskus: tag ja ajajoon](05-deployment-and-evolution/03-git-tag-and-timeline.md) | `git tag`, `git log` kahe versiooni vahel, release'ide ajajoon | Seminaris |
+| [Avaldamine ja hooldus](05-deployment-and-evolution/01-deployment-and-operations.md) | Release ja avaldamine, keskkonnad, tagasipööramine; iseseisvalt seire, hooldus, lõpetamine, CI/CD | Seminaris |
+| [Tagasiside ja järgmine ring](05-deployment-and-evolution/02-feedback-and-evolution.md) | Väljund, tulemus ja mõju; mõõdik; tagasiside; parandus või uus uurimine | Seminaris |
+| [Giti oskus: tag ja ajajoon](05-deployment-and-evolution/03-git-tag-and-timeline.md) | `git tag`, `git log --merges` kahe versiooni vahel, release'ide ajajoon | Seminaris |
 
 ### [Sõnastik](glossary.md)
 

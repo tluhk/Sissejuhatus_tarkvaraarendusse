@@ -1,73 +1,72 @@
-[← Kasutuselevõtt ja käitus](01-deployment-and-operations.md) | [Sisukord](../README.md) | [Järgmine: Giti oskus: tag ja ajajoon →](03-git-tag-and-timeline.md)
+[← Avaldamine ja hooldus](01-deployment-and-operations.md) | [Sisukord](../README.md) | [Järgmine: Giti oskus: tag ja ajajoon →](03-git-tag-and-timeline.md)
 
-# Tagasiside ja areng
+# Tagasiside ja järgmine ring
 
 **Märge:** Seminaris
-
-> [!NOTE]
-> See leht on mustand. Seminari 5 sisu võib pärast selle esimest läbiviimist muutuda.
 
 ## Väljund, tulemus ja mõju
 
 | Mõiste | Küsimus | Näide (väljamõeldud) |
 |---|---|---|
-| **Väljund** (*output*) | mida me valmis tegime? | tunniplaanis on nüüd järgmise loengu vaade |
-| **Tulemus** (*outcome*) | mida inimene saab nüüd teisiti teha? | õppija leiab järgmise loengu 10 sekundiga, varem kulus 40 |
-| **Mõju** (*impact*) | kuidas muutus algne probleem? | valesse ruumi minevaid õppijaid on vähem |
+| **Väljund** (*output*) | mida me valmis tegime? | tunniplaanis on järgmise loengu vaade |
+| **Tulemus** (*outcome*) | mida inimene saab nüüd teisiti teha? | tudeng leiab järgmise loengu 10 sekundiga, varem kulus 40 |
+| **Mõju** (*impact*) | kas algne probleem vähenes? | valesse ruumi minevaid tudengeid on vähem |
 
-Funktsiooni valmimine ei tõesta, et probleem vähenes. Selleks on vaja **lähtetaset** (kuidas oli enne), mõõdikut ja tagasisidet. Seepärast tasus juba osas 4 mõõta praegust olukorda.
+Funktsiooni valmimine ei tõesta, et probleem vähenes. Selleks on vaja teada, kuidas oli enne (**lähtetase**), ja mõõta, kuidas on nüüd.
 
-## Mõõdikud
+## Mõõdik
 
 Hea mõõdik aitab otsustada, mida edasi teha.
 
-| | Näide | Mis on valesti või õigesti |
+| | Näide | Miks |
 |---|---|---|
-| **Edevusmõõdik** | lehte külastati 5000 korda | Arv näeb hea välja, aga ei ütle, kas inimesed said oma eesmärgi täidetud. Võib-olla külastasid nad mitu korda, sest ei leidnud vajalikku. |
-| **Otsustusmõõdik** | 90% kasutajatest leidis järgmise loengu ilma rühma uuesti valimata | Näitab, kas lahendus töötab, ja annab põhjuse midagi muuta või mitte. |
+| **Edevusmõõdik** | lehte külastati 5000 korda | Arv näeb hea välja, aga ei ütle, kas inimesed leidsid vajaliku. Võib-olla käisid nad mitu korda, sest ei leidnud. |
+| **Otsustusmõõdik** | 9 tudengit 10-st leidis järgmise loengu ilma rühma uuesti valimata | Näitab, kas lahendus töötab, ja annab põhjuse midagi muuta või mitte. |
 
-Küsi iga mõõdiku kohta: **millise otsuse ma selle põhjal teen?** Kui vastust pole, on see tõenäoliselt edevusmõõdik.
+Küsi iga mõõdiku kohta: **millise otsuse ma selle põhjal teen?** Kui vastust pole, on see edevusmõõdik.
+
+Osa 4 mõõdetavad kvaliteedinõuded on head mõõdikud, sest neil on juba piir.
 
 ## Tagasiside
 
-Tagasisidet saab mitmest allikast:
+Tagasiside tuleb mitmest kohast:
 
 - kasutajatega vestlemine ja nende tegevuse vaatlemine, nagu osas 2;
 - toe pöördumised ja veateated;
 - seire andmed;
 - tagasiside vorm või Issue'd.
 
-Tagasiside lõppeb backlog'is: iga oluline leid saab Issue ja läheb järjestamisse nagu iga teine töö.
+## Järgmine ring
 
-## Millal uuesti uurida
+Elutsükkel ei lõpe avaldamisega. Tagasiside viib tagasi selle alguse juurde ja sealt algab järgmine versioon.
 
-Ka toimiv teenus võib aja jooksul sobimatuks muutuda: kasutajad, töökorraldus ja vajadused muutuvad. Siis ei piisa üksikute ekraanide parandamisest, vaid tuleb uuesti teha discovery, nagu osas 2.
+```mermaid
+flowchart LR
+    A[Avaldamine] --> T[Tagasiside]
+    T --> K{Kus on viga?}
+    K -->|lahenduses| P[Parandus]
+    K -->|probleemi arusaamises| U[Uus uurimine]
+    P --> I[Issue backlog'is]
+    U --> I
+    I --> V[Järgmine versioon]
+    V --> A
+```
 
-Näiteks Ühendkuningriigi justiitsministeeriumi digimeeskond kirjeldab, miks nad läksid tagasi juba toimiva teenuse juurde ja uurisid seda tervikuna uuesti ([What we learned from revisiting a live service](https://mojdigital.blog.gov.uk/2026/03/18/what-we-learned-from-revisiting-a-live-service/)).
+Iga olulise tagasiside puhul küsi: **kas viga on lahenduses või meie arusaamises probleemist?**
 
-Küsi:
+- **Lahenduses:** lahendus ei tee seda, mida pidi. Näiteks uues telefonis pole kursus valitud ja tudeng näeb võõraid päevi. Parandus: avavaade küsib kursust kohe.
+- **Probleemi arusaamises:** lahendus töötab, aga probleem ei kao. Näiteks vaade jääb meelde, aga tudengid jõuavad ikka valesse ruumi, sest valikained on teises süsteemis. Siis ei aita parandus. Tuleb probleem uuesti läbi uurida, nagu osas 2.
 
-1. Milline osa sinu probleemist või kasutajate olukorrast võib aasta jooksul muutuda?
-2. Milline tagasiside ütleks, et lahendus enam ei sobi?
+Mõlemal juhul saab tagasisidest **Issue**, mis läheb backlog'i nagu iga teine töö. Uus otsus viitab vanale, nagu osas 4.
 
-## Demo kui oletuse kontroll
-
-Väike töötav demo, mida saab ka AI abil kiiresti teha, aitab mõnikord kontrollida üht olulist oletust. Demo on kasulik ainult siis, kui sellest õpitakse. Enne alustamist pane kirja:
-
-- millist oletust demo kontrollib;
-- kellelt ja millist tagasisidet vajad;
-- mis on maksimaalne ajakulu ja millal töö katkestad;
-- kuidas kontrollid AI loodud väljundit.
-
-Kui demo tekitab palju parandamist ega vasta küsimusele, on ka see tulemus, mida tuleb ausalt hinnata.
+Ka toimiv teenus võib aja jooksul sobimatuks muutuda, sest kasutajad ja nende vajadused muutuvad. Näiteks Ühendkuningriigi justiitsministeeriumi digimeeskond läks tagasi juba toimiva teenuse juurde ja uuris selle uuesti läbi ([What we learned from revisiting a live service](https://mojdigital.blog.gov.uk/2026/03/18/what-we-learned-from-revisiting-a-live-service/)).
 
 ## Kontrolli ennast
 
-1. Mis vahe on väljundil, tulemusel ja mõjul? Too oma projekti kohta näide.
+1. Mis vahe on väljundil, tulemusel ja mõjul?
 2. Miks on külastuste arv sageli edevusmõõdik?
-3. Kuidas tagasiside jõuab backlog'i?
-4. Millal ei piisa parandamisest ja tuleb teenus uuesti läbi uurida?
+3. Millal tagasiside järel parandada ja millal probleem uuesti läbi uurida?
 
 ---
 
-[← Kasutuselevõtt ja käitus](01-deployment-and-operations.md) | [Sisukord](../README.md) | [Järgmine: Giti oskus: tag ja ajajoon →](03-git-tag-and-timeline.md)
+[← Avaldamine ja hooldus](01-deployment-and-operations.md) | [Sisukord](../README.md) | [Järgmine: Giti oskus: tag ja ajajoon →](03-git-tag-and-timeline.md)
