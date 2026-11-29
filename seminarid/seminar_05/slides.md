@@ -210,14 +210,14 @@ Elutsükkel on ring, mitte sirge joon.
 
 ## 5. Harjutus: „Tagasiside tuli, mis nüüd?”
 
-Iga tiim saab kaardi: tagasiside kuu aega pärast avaldamist. Vastake:
+Kaart: tagasiside teie lahenduse kohta kuu aega pärast avaldamist.
 
-1. **Mida tagasiside ütleb?** Mis on valmis ja mis kasutaja jaoks ei muutunud?
-2. **Kus on viga?** Lahenduses või probleemi arusaamises?
-3. **Mida teeme?** Issue koos hinnanguga.
-4. **Mille järgi näeme, et see aitas?** Üks mõõdik.
+1. **Mida tagasiside ütleb?** Mis on valmis tehtud ja mis kasutaja jaoks siiski ei muutunud?
+2. **Kus on viga?** Lahenduses → parandame. Probleemi arusaamises → uurime uuesti.
+3. **Mida teeme?** Issue: pealkiri ja ajahinnang tundides.
+4. **Kuidas näeme, et see aitas?** Üks mõõdik, mis aitab otsustada.
 
-Vastused faili `decisions/005-kasutuselevott-ja-areng.md`. Aega 35 minutit.
+Vastused: `decisions/005-kasutuselevott-ja-areng.md`. Issue tiimi repos. 35 min.
 
 <!-- Jaga kaardid välja, need on õpetaja juhendis tiimide kaupa. Kaardid on väljamõeldud, aga tehtud iga tiimi enda lahenduse järgi. Üks arvuti tiimi kohta, vastutab tooteomanik, väiksemas tiimis projektijuht. Umbes 35 minutit. Esimene küsimus eristab väljundit ja tulemust. Teine on kõige tähtsam. Kui tiim jääb selle juures toppama, küsi: kas lahendus teeb seda, mida pidi? Kui jah, aga probleem ei kadunud, on viga arusaamises. Kolmas küsimus: Issue luuakse päriselt tiimi repos ja sellel on hinnang. Neljas küsimus: mõõdik peab aitama otsustada, mitte olema külastuste arv. Vastused lähevad faili decisions/005 ja see läheb release'i v1.0.0. -->
 
