@@ -4,29 +4,29 @@ Töödokument seminari 5 ülesehitamiseks. Täiendame seda samm-sammult. Kui kav
 
 ## Põhiidee
 
-Seminarides 2–4 jõudsid tiimid elutsüklis disaini ja testimiseni. Seminar 5 näitab, mis saab edasi: süsteem jõuab kasutajateni, kasutajatelt tuleb tagasiside ja sellest algab järgmine arendusring. Elutsükkel on ring, mitte sirge joon.
+Seminarides 2–4 jõudsid tiimid elutsüklis disaini ja testimiseni. Seminar 5 näitab, mis saab edasi: süsteem avaldatakse, kasutajatelt tuleb tagasiside ja sellest algab järgmine arendusring. Elutsükkel on ring, mitte sirge joon.
 
-Release ja tag ei ole uued teemad, neid on tehtud seminarist 2 alates. Uus on see, et release ei vii veel midagi kasutajani. Selleks on kasutuselevõtt.
+Release ja tag ei ole uued teemad, neid on tehtud seminarist 2 alates. Uus on see, et release ei vii veel midagi kasutajani. Selleks on avaldamine.
 
 ## Eesmärk
 
-Tiim kirjeldab, kuidas tema lahendus jõuaks kasutajateni, mille järgi ta näeb, kas see aitab, ja kuidas tagasisidest saab järgmise versiooni töö.
+Tiim näeb oma lahenduse peal, kuidas tagasisidest saab järgmise versiooni töö: kas lahendust parandatakse või tuleb probleem uuesti läbi uurida.
 
 ## Tulemus: release `v0.4.0`
 
-- **Kasutuselevõtu plaan:** kellele ja kuidas lahendus jõuab ning millal pööratakse tagasi.
-- **Mõõdikud:** 3 märki, mis näitavad, kas lahendus aitab.
-- **Järgmine ring:** 2–3 Issue't oodatavast tagasisidest.
-- **Ajajoon:** release'ide `v0.1.0`–`v0.4.0` ajajoone algus eksami jaoks.
+- **Tagasiside analüüs:** seminari harjutuse vastused failis `decisions/005-kasutuselevott-ja-areng.md`.
+- **Järgmine ring:** tagasisidest tulnud Issue koos hinnangu ja mõõdikuga.
+- **Ajajoon:** release'ide `v0.1.0`–`v0.4.0` ajajoon failis `releases/ajajoon.md` eksami jaoks. Tehakse kodutöös.
 
 ## Seminari sammud
 
 1. Projectsi tahvli ja `v0.3.0` läbivaatus, rollivahetus.
-2. Kasutuselevõtt: release ja kasutuselevõtt, keskkonnad, tagasipööramine.
-3. Tagasiside: väljund, tulemus ja mõju; mõõdik, mis aitab otsustada.
-4. Järgmine ring: tagasisidest saab Issue ja Issue'st järgmine versioon.
-5. Git: tag'ide lugemine terminalis (`git tag`, `git log v0.2.0..v0.3.0`) ja ajajoon.
-6. Kodutöö 5, release `v0.4.0` ja eksam.
+2. Teooria: avaldamine, keskkonnad ja tagasipööramine.
+3. Teooria: tagasiside, väljund, tulemus ja mõju, mõõdik, mis aitab otsustada.
+4. Teooria: järgmine ring. Tagasisidest saab Issue ja Issue'st järgmine versioon.
+5. Harjutus „Tagasiside tuli, mis nüüd?”.
+6. Giti demo: `git tag` ja `git log --merges`.
+7. Kodutöö 5, release `v0.4.0` ja eksam.
 
 ## Projectsi tahvlist vaatame
 
@@ -34,7 +34,65 @@ Tiim kirjeldab, kuidas tema lahendus jõuaks kasutajateni, mille järgi ta näeb
 - Kuidas läksid kokku hinnang ja tegelik aeg?
 - Mis jäi backlog'i? See on sissejuhatus sammule 4.
 
+## Teooria
+
+Iga teema kohta on lühike selgitus. Põhjalikum sisu on konspekti 5. osas.
+
+- **Avaldamine.** Release fikseerib versiooni, avaldamine viib selle kõigile kasutajatele. Läbi tuleb mõelda, millal avaldada, kuidas kasutajad muudatusest teada saavad ja kes vastutab, kui midagi läheb katki.
+- **Keskkonnad.** Tarkvara liigub arendaja arvutist testkeskkonda ja sealt toodangusse. Viga testis on odav, viga toodangus mõjutab päris inimesi.
+- **Tagasipööramine.** Kui uus versioon teeb asja katki, taastatakse eelmine töötav versioon. Tingimus tuleb ette kirja panna.
+- **Tagasiside.** Väljund on see, mis valmis tehti. Tulemus on see, mida inimene saab nüüd teisiti teha. Mõju on see, kas algne probleem vähenes. Hea mõõdik aitab otsustada, külastuste arv üksi seda ei tee.
+- **Järgmine ring.** Tagasisidest tuleb Issue, see läheb backlog'i ja sellest saab järgmine versioon. Mõnikord tuleb alustada uuesti probleemi uurimisest.
+
+## Harjutus: „Tagasiside tuli, mis nüüd?”
+
+Tiimiharjutus, umbes 35 minutit. Iga tiim saab väljamõeldud tagasiside oma lahenduse kohta, vastab neljale küsimusele ja kirjutab vastused faili `decisions/005-kasutuselevott-ja-areng.md`.
+
+1. **Mida tagasiside ütleb?** Mis on valmis (väljund) ja mis kasutaja jaoks ei muutunud (tulemus)?
+2. **Kus on viga?** Kas lahenduses (parandame) või probleemi arusaamises (uurime uuesti)?
+3. **Mida teeme?** Issue koos hinnanguga.
+4. **Mille järgi näeme, et see aitas?** Üks mõõdik, mis aitab otsustada.
+
+Lõpus ütleb iga tiim ühe lausega oma kaardi ja otsuse.
+
+### Tagasiside kaardid
+
+Kaardid on väljamõeldud ja tehtud iga tiimi lahenduse järgi. Osa viib parandusele, osa uue uurimiseni, nii et klass näeb mõlemat.
+
+| Tiim | Lahendus | Kaart: „kuu aega pärast avaldamist...” | Oodatav suund |
+|---|---|---|---|
+| 01 | Nädala- ja kuuvaade telefonis | 70% kasutajatest avab lehe telefonis, kuuvaadet avati telefonis kaks korda. | parandus |
+| 02 | Järgmine koolipäev avavaates | Tugi sai 6 kirja: tunniplaan näitab vale kursuse päevi. Uues telefonis polnud kursus valitud. | parandus, seotud tiimi kompromissiga |
+| 04 | Muudatuste teavitused | Pooled tudengid lülitasid teavitused välja, sest neid tuli ka teiste rühmade kohta. | parandus |
+| 06 | – | Kaart tuleb teha, kui tiimi lahendus on teada. | – |
+| 07 | Valitud vaade jääb meelde | Vaade jääb meelde, aga tudengid jõuavad ikka valesse ruumi, sest valikained on ÕIS-is. | uus uurimine |
+| 08 | Kalendrivaade | Enamik tudengeid kasutab ikka oma Google'i kalendrit ja kooli kalendrivaadet ei ava. | uus uurimine |
+| 10 | Isiklik tunniplaan | Kool läheb üle uuele tunniplaanisüsteemile ja andmevoog katkeb kahe nädala pärast. | tagasipööramine või lõpetamine |
+
+### Näidisvastus (tiim 02)
+
+1. Avavaade on valmis, aga uues telefonis pole kursus valitud ja tudeng näeb võõraid päevi.
+2. Viga on lahenduses. Tiim tegi ise kompromissi, et valik salvestub ainult brauserisse.
+3. Issue „Uues seadmes küsi kursust avavaates kohe”, hinnang 2 h. Otsus 005 viitab otsusele 003.
+4. Mõõdik: vale kursuse kohta tulnud kirjade arv. Kui see ei vähene, vaatame kompromissi uuesti üle.
+
+## Giti demo
+
+Õpetaja näitab tiimi repo näitel:
+
+```bash
+git switch main
+git pull
+git tag                                          # kõik versioonid
+git log --oneline --merges v0.1.0..v0.2.0        # ainult ühendatud PR-id
+git log --oneline v0.1.0..v0.2.0 -- decisions/   # ainult otsuste muudatused
+```
+
+Ilma `--merges` võtmeta oli tiimi 02 repos kahe versiooni vahel 54 commit'i, sellega 18 rida. Ajajoone koostab tiim kodutöös.
+
 ## Lahtised küsimused
 
 - **Aeg.** Seminar on 3.12.2026 ja eksam 17.12.2026, mõlemad 14.15–17.30. Kodutöö 5 ja eksami ettevalmistus jäävad samasse kahte nädalasse. Kas kodutöö 5 maht väheneb või ühendatakse `v0.4.0` ja `v1.0.0`?
 - **Ruum.** Tunniplaanis pole 3.12 ja 17.12 ruumi märgitud.
+- **Tiim 06.** Repos on ainult README, release'e ega tag'e pole.
+- **Andmeallikas.** Kolledži tunniplaanil on CSV- ja iCal-eksport. Kas näidata seda tiimidele seminari 4 kontrollimata eelduse vastusena?
