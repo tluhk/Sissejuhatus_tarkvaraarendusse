@@ -54,8 +54,8 @@ flowchart LR
 
 Iga olulise tagasiside puhul küsi: **kas viga on lahenduses või meie arusaamises probleemist?**
 
-- **Lahenduses:** lahendus ei tee seda, mida pidi. Näiteks uues telefonis pole kursus valitud ja tudeng näeb võõraid päevi. Parandus: avavaade küsib kursust kohe.
-- **Probleemi arusaamises:** lahendus töötab, aga probleem ei kao. Näiteks vaade jääb meelde, aga tudengid jõuavad ikka valesse ruumi, sest valikained on teises süsteemis. Siis ei aita parandus. Tuleb probleem uuesti läbi uurida, nagu osas 2.
+- **Lahenduses:** lahendus ei tee seda, mida pidi. Näiteks otsing õppejõu nime järgi ei leia täpitähtedega nimesid. Parandus: otsing arvestab täpitähti.
+- **Probleemi arusaamises:** lahendus töötab, aga probleem ei kao. Näiteks otsing töötab, aga tudengid otsivad tegelikult õppejõu konsultatsiooniaegu, mida tunniplaanis pole. Siis ei aita parandus. Tuleb probleem uuesti läbi uurida, nagu osas 2.
 
 Mõlemal juhul saab tagasisidest **Issue**, mis läheb backlog'i nagu iga teine töö. Uus otsus viitab vanale, nagu osas 4.
 

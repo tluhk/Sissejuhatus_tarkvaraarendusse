@@ -198,13 +198,13 @@ Elutsükkel on ring, mitte sirge joon.
 
 ## Parandus või uus uurimine?
 
-**Parandus:** uues telefonis pole kursus valitud ja tudeng näeb võõraid päevi.
-→ Avavaade küsib kursust kohe.
+**Parandus:** otsing õppejõu nime järgi ei leia täpitähtedega nimesid.
+→ Otsing parandatakse ja täpitähtedega nimed lisatakse testi.
 
-**Uus uurimine:** vaade jääb meelde, aga tudengid jõuavad ikka valesse ruumi, sest valikained on teises süsteemis.
+**Uus uurimine:** otsing töötab, aga tudengid otsivad tegelikult õppejõu konsultatsiooniaegu, mida tunniplaanis pole.
 → Parandus ei aita. Tuleb uurida, nagu seminaris 2.
 
-<!-- Kaks näidet samast tunniplaanist. Esimeses ei tee lahendus seda, mida pidi: kursuse valik on salvestatud ainult brauserisse ja uues telefonis näeb tudeng võõraid päevi. See on viga lahenduses ja parandus on selge: avavaade küsib kursust kohe. Teises näites lahendus töötab: vaade jääb meelde. Aga tudengid jõuavad ikka valesse ruumi, sest valikained on teises süsteemis ja tunniplaanis neid polegi. Ükski vaate parandus seda ei lahenda. Me saime probleemist valesti aru ja tuleb minna tagasi uurimise juurde, nagu seminaris 2. See on kallim, aga väärtuslikum leid. Uus otsus viitab vanale, nagu seminaris 4: otsuse muutmine ei ole läbikukkumine. -->
+<!-- Kaks näidet samast tunniplaanist. Mõlemas on tunniplaani lisatud otsing õppejõu nime järgi. Esimeses ei tee lahendus seda, mida pidi: täpitähtedega nime, näiteks „Mägi”, otsing ei leia. See on viga lahenduses ja parandus on selge. Teises näites otsing töötab, aga tudengid otsisid tegelikult õppejõu konsultatsiooniaegu ja neid tunniplaanis polegi. Ükski otsingu parandus seda ei lahenda. Me saime probleemist valesti aru ja tuleb minna tagasi uurimise juurde, nagu seminaris 2. See on kallim, aga väärtuslikum leid. Uus otsus viitab vanale, nagu seminaris 4: otsuse muutmine ei ole läbikukkumine. -->
 
 ---
 

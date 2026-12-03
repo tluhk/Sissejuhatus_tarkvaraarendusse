@@ -105,12 +105,12 @@ Tiimi 06 kaart lähtub teie Issue #1 probleemist 2. Kui valisite muu lahenduse, 
 
 ### Näide (väljamõeldud)
 
-**Kaart:** *Kuu aega pärast avaldamist sai tugi 6 kirja: tunniplaan näitab vale kursuse päevi.*
+**Kaart:** *Tunniplaanis saab nüüd otsida õppejõu nime järgi. Kuu aega pärast avaldamist sai tugi 5 kirja: kui õppejõu nimes on täpitäht, näiteks „Mägi”, ei leia otsing midagi.*
 
-1. **Mida tagasiside ütleb?** Uus avavaade on valmis. Aga kui tudeng avab tunniplaani uues telefonis, pole tema kursus valitud ja ta näeb võõraid päevi.
-2. **Kus on viga?** Lahenduses. Kursuse valik salvestub ainult brauserisse, uues telefonis seda pole.
-3. **Mida teeme?** Issue „Uues seadmes küsi kursust avavaates kohe”, hinnang 2 h.
-4. **Kuidas näeme, et see aitas?** Vale kursuse kohta tulnud kirjade arv. Kui see ei vähene, otsime teise lahenduse.
+1. **Mida tagasiside ütleb?** Otsing on valmis ja töötab enamiku nimedega. Aga täpitähtedega nimega õppejõu tunde tudeng ei leia.
+2. **Kus on viga?** Lahenduses. Otsing ei tee seda, mida pidi: täpitähtedega nimesid ei testitud.
+3. **Mida teeme?** Issue „Otsing leiab ka täpitähtedega nimed”, hinnang 3 h.
+4. **Kuidas näeme, et see aitas?** Tulemuseta otsingute arv nädalas. Kui see ei vähene, otsime teise põhjuse.
 
 **Valmis, kui:** failis on nelja küsimuse vastused ja Issue on tiimi repos olemas.
 
