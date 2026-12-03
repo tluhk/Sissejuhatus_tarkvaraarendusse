@@ -52,7 +52,7 @@ Kaart lähtub teie Issue #1 probleemist 2. Kui valisite muu lahenduse, öelge se
 
 **Teie lahendus:** tabeli asemel on päeva-, nädala- ja kuuvaatega kalender. Valik jääb brauserisse meelde ja muudetud tundidel on märge „Muudetud”. Vt otsused 004–006.
 
-**Kaart:** enamik tudengeid kasutab ikka oma Google'i kalendrit ja kooli kalendrivaadet ei ava.
+**Kaart:** uus kalendrivaade töötab ja kes selle avas, sai kiiresti ülevaate. Aga enamik tudengeid avas seda ainult paar korda. Üks kirjutas: „Mu Google'i kalendris on ka töö ja trenn. Kooli kalendrit eraldi vaadata on lihtsalt üks koht juures.”
 
 ## Tiim 10
 
