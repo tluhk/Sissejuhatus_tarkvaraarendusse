@@ -2,29 +2,37 @@
 
 Kaardid on harjutuse „Tagasiside tuli, mis nüüd?” jaoks. Iga kaart on väljamõeldud tagasiside teie enda lahenduse kohta.
 
-Kujutage ette, et teie lahendus avaldati ja kuu aega hiljem tuli selline tagasiside. Leidke oma tiimi kaart ja vastake [harjutuse neljale küsimusele](seminar.md#neli-küsimust).
+Kujutage ette, et teie lahendus avaldati ja kuu aega hiljem tuli selline tagasiside. Leidke oma tiimi kaart ja vastake [harjutuse neljale küsimusele](seminar.md#neli-küsimust). Võrrelge kaarti oma probleemiga: kas lahendus töötab ja kas probleem kadus?
 
 ## Tiim 01
 
-**Teie lahendus:** nädala ülevaade ja järgmine õppepäev.
+**Teie probleem:** tudengil on raske saada kiiret ülevaadet oma kursuse õppepäevadest ja kellaaegadest. Tühjal nädalal ei näe ta, millal järgmine õppetöö toimub.
+
+**Teie lahendus:** eraldi ülevaatevaade, mis võtab tunnid kolledži tunniplaani iCal-ekspordist. Nädal on arvutis ja telefonis korraga näha ning tühjal nädalal näitab vaade järgmist õppepäeva. Vt otsused 003 ja 004.
 
 **Kaart:** ülevaade näitab nädala õppepäevi ja tühjal nädalal järgmist õppepäeva. Aga teisipäeval tõsteti reedene loeng hommikule ja ülevaade näitas veel järgmisel päeval vana aega. Neli tudengit tuli kooli valel ajal.
 
 ## Tiim 02
 
-**Teie lahendus:** järgmine koolipäev avavaates.
+**Teie probleem:** sessioonõppe tudeng ei näe kiiresti, millistel päevadel on lähinädalatel koolipäevad. Leht avaneb tänase päeva vaates, mis on enamasti tühi.
 
-**Kaart:** tugi sai 6 kirja: tunniplaan näitab vale kursuse päevi. Uues telefonis polnud kursus valitud.
+**Teie lahendus:** leht avaneb järgmise koolipäevaga ja näitab nelja nädala koolipäevi. Kursuse valik salvestub ainult brauserisse. Vt otsused 003 ja 004.
+
+**Kaart:** tugi sai 6 kirja. Uues telefonis tuli kursus uuesti valida. Mitu tudengit valis kogemata naaberkursuse, nägi selle koolipäevi ja tuli kooli valel päeval.
 
 ## Tiim 04
 
-**Teie lahendus:** muudatuste teavitused.
+**Teie probleem:** sessioonõppe tudeng ei saa tunniplaani muudatusest õigel ajal teada. Ta kontrollib plaani korduvalt või sõidab kooli asjata.
 
-**Kaart:** pooled tudengid lülitasid teavitused välja, sest neid tuli ka teiste rühmade kohta.
+**Teie lahendus:** tudeng valib rühma, mida jälgida, ja saab teate selle rühma muudatuste kohta. Muudatuste vaates saab kontrollida, mis muutus. Vt otsused 004 ja 005.
+
+**Kaart:** pooled tudengid lülitasid teavitused välja. Teateid tuli ka nende rühma ainete kohta, mida nad ei võta, ja oma muudatus läks teiste vahel kaduma.
 
 ## Tiim 06
 
-**Teie lahendus:** ainult oma eriala ained.
+**Teie probleem:** kui tudeng on eriala valinud, näitab ainefilter ikka kõigi kolledži aineid. Vt Issue #1, probleem 2.
+
+**Teie lahendus:** pärast eriala valikut on nimekirjas ainult selle eriala ained.
 
 **Kaart:** eriala valik töötab ja nimekirjas on ainult oma eriala ained. Aga kursuse grupivestluses küsitakse sama palju kui enne, mis tund homme on. Mitu tudengit ütles, et ei tea, kust tunniplaani üldse leida.
 
@@ -32,18 +40,24 @@ Kaart lähtub teie Issue #1 probleemist 2. Kui valisite muu lahenduse, öelge se
 
 ## Tiim 07
 
-**Teie lahendus:** valitud vaade jääb meelde.
+**Teie probleem:** tudeng tahab telefonis või arvutis kiiresti leida järgmise loengu aja ja ruumi ning olla kindel, et vaatab õige kursuse plaani.
 
-**Kaart:** vaade jääb meelde, aga tudengid jõuavad ikka valesse ruumi, sest valikained on ÕIS-is.
+**Teie lahendus:** järgmine loeng on selgemalt näha, kursuse nimi jääb nähtavaks ja valikud jäävad meelde. Vt otsused 003 ja 004.
+
+**Kaart:** valik jääb meelde ja kursuse nimi on näha. Aga tudengid ei leia ikka oma valikaine loengut, sest valikained on ÕIS-is ja rühma tunniplaanis neid pole.
 
 ## Tiim 08
 
-**Teie lahendus:** kalendrivaade.
+**Teie probleem:** tudeng tahab kiiret ülevaadet oma päevast, nädalast või kuust. Praegu kasutab ta selleks tunniplaani kõrval eraldi kalendrirakendust.
+
+**Teie lahendus:** tabeli asemel on päeva-, nädala- ja kuuvaatega kalender. Valik jääb brauserisse meelde ja muudetud tundidel on märge „Muudetud”. Vt otsused 004–006.
 
 **Kaart:** enamik tudengeid kasutab ikka oma Google'i kalendrit ja kooli kalendrivaadet ei ava.
 
 ## Tiim 10
 
-**Teie lahendus:** isiklik tunniplaan.
+**Teie probleem:** valikainete või mitme rühma ainetega tudeng vahetab rühmavaateid ja kirjutab oma nädala käsitsi kokku.
 
-**Kaart:** kool läheb üle uuele tunniplaanisüsteemile ja andmevoog katkeb kahe nädala pärast.
+**Teie lahendus:** isiklik tunniplaan, mis koostatakse reeglite põhjal Sahtli andmevoost ja mida tudeng saab kinnitada või parandada. Vt otsused 003 ja 005.
+
+**Kaart:** kool läheb üle uuele tunniplaanisüsteemile ja Sahtli andmevoog lõpeb kahe nädala pärast jäädavalt. 120 tudengit on oma isikliku tunniplaani juba kinnitanud.

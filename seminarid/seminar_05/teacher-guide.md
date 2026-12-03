@@ -45,21 +45,21 @@ Osa kaarte viib parandusele, osa uue uurimiseni, nii et klass näeb mõlemat juh
 | Tiim | Lahendus | Kaart: „kuu aega pärast avaldamist...” | Oodatav suund |
 |---|---|---|---|
 | 01 | Nädala ülevaade ja järgmine õppepäev | Ülevaade näitab nädala õppepäevi ja tühjal nädalal järgmist õppepäeva. Aga teisipäeval tõsteti reedene loeng hommikule ja ülevaade näitas veel järgmisel päeval vana aega. Neli tudengit tuli kooli valel ajal. | parandus, seotud tiimi riskiga R4 ja eeldusega E4 |
-| 02 | Järgmine koolipäev avavaates | Tugi sai 6 kirja: tunniplaan näitab vale kursuse päevi. Uues telefonis polnud kursus valitud. | parandus, seotud tiimi kompromissiga otsuses 003 |
-| 04 | Muudatuste teavitused | Pooled tudengid lülitasid teavitused välja, sest neid tuli ka teiste rühmade kohta. | parandus |
+| 02 | Järgmine koolipäev avavaates, kursus salvestub brauserisse | Tugi sai 6 kirja. Uues telefonis tuli kursus uuesti valida. Mitu tudengit valis kogemata naaberkursuse, nägi selle koolipäevi ja tuli kooli valel päeval. | parandus, seotud tiimi riskiga R8 (kompromiss otsuses 004) |
+| 04 | Teavitused jälgitava rühma muudatustest | Pooled tudengid lülitasid teavitused välja. Teateid tuli ka nende rühma ainete kohta, mida nad ei võta, ja oma muudatus läks teiste vahel kaduma. | parandus, seotud tiimi lahtise küsimusega „Kas rühmapõhisest jälgimisest piisab?” (otsus 004) |
 | 06 | Ainult oma eriala ained (Issue #1, probleem 2) | Eriala valik töötab ja nimekirjas on ainult oma eriala ained. Aga kursuse grupivestluses küsitakse sama palju kui enne, mis tund homme on. Mitu tudengit ütles, et ei tea, kust tunniplaani üldse leida. | uus uurimine, seotud tiimi probleemiga 3 (tunniplaani on raske leida) |
-| 07 | Valitud vaade jääb meelde | Vaade jääb meelde, aga tudengid jõuavad ikka valesse ruumi, sest valikained on ÕIS-is. | uus uurimine |
-| 08 | Kalendrivaade | Enamik tudengeid kasutab ikka oma Google'i kalendrit ja kooli kalendrivaadet ei ava. | uus uurimine |
-| 10 | Isiklik tunniplaan | Kool läheb üle uuele tunniplaanisüsteemile ja andmevoog katkeb kahe nädala pärast. | tagasipööramine või lõpetamine |
+| 07 | Järgmine loeng selgemalt, kursuse nimi nähtav, valikud jäävad meelde | Valik jääb meelde ja kursuse nimi on näha. Aga tudengid ei leia ikka oma valikaine loengut, sest valikained on ÕIS-is ja rühma tunniplaanis neid pole. | uus uurimine, seotud teekonna sammuga 4 ja välja jäetud suunaga B (otsus 003) |
+| 08 | Kalendrivaade tabeli asemel | Enamik tudengeid kasutab ikka oma Google'i kalendrit ja kooli kalendrivaadet ei ava. | uus uurimine: tiim ei kontrollinud, kas tudengid eraldi kalendrist loobuvad |
+| 10 | Isiklik tunniplaan Sahtli andmevoost | Kool läheb üle uuele tunniplaanisüsteemile ja Sahtli andmevoog lõpeb kahe nädala pärast jäädavalt. 120 tudengit on oma isikliku tunniplaani juba kinnitanud. | tagasipööramine või lõpetamine; mis saab kinnitatud valikutest (vrd tiimi risk R4, mis eeldab ajutist katkestust) |
 
 **Tiim 06.** Tiimi repos on ainult README ja Issue #1 kolme probleemikandidaadiga. Otsusefaile, backlog'i ega release'e pole. Kaart eeldab, et tiim valis probleemi 2. Kui tiim valis tegelikult muu lahenduse, kohanda kaarti tunnis suuliselt. Kaardi mõte on näidata, et lahendus võib töötada, kuigi probleem ei kao. Tiimi oma probleem 3 osutub siin tegelikuks takistuseks.
 
 ### Näidisvastus (tiim 02)
 
-1. Avavaade on valmis, aga uues telefonis pole kursus valitud ja tudeng näeb võõraid päevi.
-2. Viga on lahenduses. Tiim tegi ise kompromissi, et valik salvestub ainult brauserisse.
-3. Issue „Uues seadmes küsi kursust avavaates kohe”, hinnang 2 h. Otsus 005 viitab otsusele 003.
-4. Mõõdik: vale kursuse kohta tulnud kirjade arv. Kui see ei vähene, vaatame kompromissi uuesti üle.
+1. Leht avaneb järgmise koolipäevaga ja see töötab. Aga uues telefonis valis tudeng kogemata naaberkursuse ega märganud seda, nii et ta tuli kooli valel päeval.
+2. Viga on lahenduses. Tiim tegi ise kompromissi, et valik salvestub ainult brauserisse (otsus 004, risk R8), ja avavaates pole näha, millise kursuse plaan see on.
+3. Issue „Näita valitud kursust avavaates ja küsi uues seadmes kinnitust”, hinnang 2 h. Otsus 005 viitab otsusele 004.
+4. Mõõdik: vale kursuse kohta tulnud kirjade arv nädalas. Kui see ei vähene, vaatame kompromissi uuesti üle.
 
 ### Juhendamine
 
