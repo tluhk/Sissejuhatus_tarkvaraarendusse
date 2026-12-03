@@ -72,10 +72,10 @@ Mõlemal juhul saab tagasisidest Issue, see läheb backlog'i ja sellest saab jä
 
 ### Mida teete
 
-1. Leidke failist [Tiimide kaardid](team-cards.md) oma tiimi **kaart**. Sellel on väljamõeldud tagasiside teie enda lahenduse kohta.
-2. Lugege kaart koos läbi ja vastake allolevale neljale küsimusele.
-3. Kirjutage vastused tiimi repos faili `decisions/005-kasutuselevott-ja-areng.md`.
-4. Looge tiimi repos Issue, mis tuleb vastusest 3.
+1. Avage fail [Tiimide kaardid](team-cards.md) ja leidke oma tiimi **kaart**. Sellel on teie probleem, teie lahendus ja väljamõeldud tagasiside.
+2. Lugege kaart koos läbi ja vastake allolevale neljale küsimusele. Allpool on näide.
+3. Kirjutage vastused tiimi repos uude faili `decisions/005-kasutuselevott-ja-areng.md`, nagu teete tavaliselt: harus ja PR-iga. PR-i ülevaatuse võite lõpetada kodutöö 5 käigus.
+4. Kolmanda küsimuse vastus on teie järgmine töö. Looge sellest tiimi repos Issue, millel on pealkiri ja ajahinnang.
 5. Lõpus ütleb iga tiim klassile kahe lausega, mis oli tagasiside ja mida otsustasite.
 
 ### Neli küsimust
