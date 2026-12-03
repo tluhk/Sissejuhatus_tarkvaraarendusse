@@ -64,12 +64,12 @@ Kodutöö 4 tagasiside on teie Issue's. Kui midagi on valesti hinnatud, kirjutag
 
 ## Rollivahetus
 
-Viimases etapis on uued rollid. Kirjutage need README-sse.
+Viimases etapis on uued rollid. Kirjutage need tiimi repo `README.md`-sse, samasse kohta, kus rollid on varemgi.
 
 - `v1.0.0` release manager ei ole varem olnud release manager.
 - Iga õppija esitleb 17.12 vähemalt ühte release'i või otsust.
 
-<!-- Rollid vahetuvad viimast korda. Viimase release'i v1.0.0 release manager peab olema keegi, kes pole seda rolli varem kandnud. Nii on iga tiimiliige vähemalt korra näinud, mida tähendab terviku eest vastutamine enne avaldamist. Kirjutage uued rollid README-sse, nagu eelmistel kordadel. Esitluse osad jagame teises pooles, kui ajajoon on läbi räägitud: iga õppija esitleb 17.12 vähemalt ühte release'i või otsust. Seepärast tasub juba täna mõelda, millise etapi juures teie panus kõige suurem oli. -->
+<!-- Rollid vahetuvad viimast korda. Viimase release'i v1.0.0 release manager peab olema keegi, kes pole seda rolli varem kandnud. Nii on iga tiimiliige vähemalt korra näinud, mida tähendab terviku eest vastutamine enne avaldamist. Kirjutage uued rollid tiimi repo juurkaustas olevasse README.md faili, nagu eelmistel kordadel. Esitluse osad jagame teises pooles, kui ajajoon on läbi räägitud: iga õppija esitleb 17.12 vähemalt ühte release'i või otsust. Seepärast tasub juba täna mõelda, millise etapi juures teie panus kõige suurem oli. -->
 
 ---
 
