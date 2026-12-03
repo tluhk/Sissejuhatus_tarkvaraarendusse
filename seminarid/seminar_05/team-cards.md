@@ -44,7 +44,7 @@ Kaart lähtub teie Issue #1 probleemist 2. Kui valisite muu lahenduse, öelge se
 
 **Teie lahendus:** järgmine loeng on selgemalt näha, kursuse nimi jääb nähtavaks ja valikud jäävad meelde. Vt otsused 003 ja 004.
 
-**Kaart:** valik jääb meelde ja kursuse nimi on näha. Aga tudengid ei leia ikka oma valikaine loengut, sest valikained on ÕIS-is ja rühma tunniplaanis neid pole.
+**Kaart:** tunniplaan näitab nüüd kohe järgmist loengut. Aga mitu tudengit kirjutas: „Tunniplaan ütles, et järgmine loeng on kell 14 ruumis 201. Tegelikult oli mul siis valikaine, mida tunniplaanis polnudki.”
 
 ## Tiim 08
 
