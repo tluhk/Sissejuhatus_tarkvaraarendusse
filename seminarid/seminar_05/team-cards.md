@@ -18,7 +18,7 @@ Kujutage ette, et teie lahendus avaldati ja kuu aega hiljem tuli selline tagasis
 
 **Teie lahendus:** leht avaneb järgmise koolipäevaga ja näitab nelja nädala koolipäevi. Kursuse valik salvestub ainult brauserisse. Vt otsused 003 ja 004.
 
-**Kaart:** tugi sai 6 kirja. Uues telefonis tuli kursus uuesti valida. Mitu tudengit valis kogemata naaberkursuse, nägi selle koolipäevi ja tuli kooli valel päeval.
+**Kaart:** kui kursus on valitud, avaneb leht järgmise koolipäevaga. Aga tudengid vaatavad tunniplaani nii telefonis kui ka arvutis, sh kooli arvutites. Igas uues kohas tuleb kursus uuesti valida. Mitu tudengit kirjutas: „Pean ikka iga kord kursust otsima, midagi ei muutunud.”
 
 ## Tiim 04
 
