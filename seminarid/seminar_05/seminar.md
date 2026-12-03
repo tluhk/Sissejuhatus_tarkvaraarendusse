@@ -122,6 +122,15 @@ git log --oneline --merges v0.1.0..v0.2.0        # ühendatud PR-id
 git log --oneline v0.1.0..v0.2.0 -- decisions/   # otsuste muudatused
 ```
 
+- `git switch main` viib põhiharule, kus on ühendatud töö.
+- `git pull` toob GitHubist viimase seisu ja koos sellega ka tag'id.
+- `git tag` näitab kõiki versioone, näiteks `v0.1.0`, `v0.2.0` ja `v0.3.0`.
+- `v0.1.0..v0.2.0` tähendab commit'e, mis on versioonis `v0.2.0`, aga ei olnud veel versioonis `v0.1.0`.
+- `--merges` näitab ainult PR-ide ühendamisi. Üks rida on üks valmis töö.
+- `-- decisions/` näitab ainult commit'e, mis muutsid otsuste faile. Nii näed, millal ja kuidas otsused muutusid.
+
+Ilma `--merges` võtmeta näitab `git log` iga commit'i eraldi, ka väikesi parandusi. Kahe versiooni vahel võib neid olla üle 50 ja ajajoone jaoks on neid liiga palju.
+
 Esitlusel on kolm osa:
 
 1. **Probleem:** kelle oma ja millises olukorras?
