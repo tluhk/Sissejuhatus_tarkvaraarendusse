@@ -2,7 +2,77 @@
 
 Kaardid on harjutuse „Tagasiside tuli, mis nüüd?” jaoks. Iga kaart on väljamõeldud tagasiside teie enda lahenduse kohta.
 
-Kujutage ette, et teie lahendus avaldati ja kuu aega hiljem tuli selline tagasiside. Leidke oma tiimi kaart ja vastake [harjutuse neljale küsimusele](seminar.md#neli-küsimust). Võrrelge kaarti oma probleemiga: kas lahendus töötab ja kas probleem kadus?
+Kujutage ette, et teie lahendus avaldati ja kuu aega hiljem tuli selline tagasiside. Võrrelge kaarti oma probleemiga: kas lahendus töötab ja kas probleem kadus?
+
+## Kuidas harjutus käib
+
+Kogu tiim töötab koos ühes arvutis. Tööd juhib tooteomanik, väiksemas tiimis projektijuht. Aega on umbes 35 minutit.
+
+### 1. Lugege kaart (2 min)
+
+Leidke allpool oma tiimi kaart. Lugege valjult ette kolm rida: probleem, lahendus ja kaart.
+
+### 2. Vastake neljale küsimusele (15 min)
+
+Arutage küsimused järjest läbi. Tooteomanik kirjutab vastused kohe üles.
+
+1. **Mida tagasiside ütleb?** Mis on valmis tehtud ja mis kasutaja jaoks siiski ei muutunud?
+2. **Kus on viga?** Lahenduses → parandame. Arusaamises probleemist → uurime probleemi uuesti.
+3. **Mida teeme?** Järgmine töö: pealkiri ja ajahinnang tundides.
+4. **Kuidas näeme, et see aitas?** Üks mõõdik, mis aitab otsustada.
+
+Näidisvastus on [õppija juhendis](seminar.md#näide-väljamõeldud).
+
+### 3. Kirjutage otsus reposse (10 min)
+
+Töövoog on sama mis varem: Issue, haru, commit ja PR.
+
+1. Looge tiimi repos Issue „Otsus 005: tagasiside ja järgmine ring”.
+2. Tehke Issue'st haru ja kirjutage vastused uude faili `decisions/005-kasutuselevott-ja-areng.md`:
+
+```bash
+git switch main
+git pull
+git switch -c issue-<number>-feedback-decision
+# looge fail decisions/005-kasutuselevott-ja-areng.md
+git add decisions/005-kasutuselevott-ja-areng.md
+git commit -m "Add decision 005 on feedback and next round"
+git push -u origin issue-<number>-feedback-decision
+```
+
+3. Avage GitHubis PR ja lisage ülevaatajaks tiimikaaslane. Ülevaatuse ja ühendamise võite lõpetada kodutöö 5 käigus.
+
+Faili mall:
+
+```markdown
+# 005. Kasutuselevõtt ja areng
+
+**Kaart:** kopeerige siia oma tiimi kaart.
+
+## 1. Mida tagasiside ütleb?
+
+## 2. Kus on viga?
+
+Parandame lahendust / uurime probleemi uuesti, sest ...
+
+## 3. Mida teeme?
+
+Issue: #<number> „pealkiri”, hinnang ... h.
+
+## 4. Kuidas näeme, et see aitas?
+
+Mõõdik: ...
+```
+
+### 4. Looge järgmise töö Issue (3 min)
+
+Kolmanda küsimuse vastusest tehke tiimi repos veel üks Issue. Sellel on pealkiri ja ajahinnang. Pange see Projectsi tahvlil veergu Backlog. Seda tööd täna ei tehta: Issue näitab, et tagasisidest sai järgmise versiooni töö. Kirjutage selle number otsuse 005 kolmandasse vastusesse.
+
+### 5. Rääkige klassile (umbes 3 min tiimi kohta)
+
+Üks tiimiliige ütleb kahe lausega, mis oli tagasiside ja mida otsustasite. Näiteks: „Tagasiside oli, et ... . Otsustasime parandada / uurida uuesti, sest ... .”
+
+**Valmis, kui:** failis on nelja küsimuse vastused, PR on avatud ja järgmise töö Issue on Backlog'is.
 
 ## Tiim 01
 
