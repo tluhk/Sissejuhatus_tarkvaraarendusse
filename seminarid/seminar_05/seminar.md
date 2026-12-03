@@ -72,11 +72,27 @@ Mõlemal juhul saab tagasisidest Issue, see läheb backlog'i ja sellest saab jä
 
 ### Mida teete
 
-1. Õpetaja annab tiimile **kaardi**. Sellel on väljamõeldud tagasiside teie enda lahenduse kohta.
+1. Leidke allolevast tabelist oma tiimi **kaart**. Sellel on väljamõeldud tagasiside teie enda lahenduse kohta.
 2. Lugege kaart koos läbi ja vastake allolevale neljale küsimusele.
 3. Kirjutage vastused tiimi repos faili `decisions/005-kasutuselevott-ja-areng.md`.
 4. Looge tiimi repos Issue, mis tuleb vastusest 3.
 5. Lõpus ütleb iga tiim klassile kahe lausega, mis oli tagasiside ja mida otsustasite.
+
+### Tiimide kaardid
+
+Kujutage ette, et teie lahendus avaldati ja kuu aega hiljem tuli selline tagasiside.
+
+| Tiim | Teie lahendus | Kaart |
+|---|---|---|
+| 01 | Nädala- ja kuuvaade telefonis | 70% kasutajatest avab lehe telefonis, kuuvaadet avati telefonis kaks korda. |
+| 02 | Järgmine koolipäev avavaates | Tugi sai 6 kirja: tunniplaan näitab vale kursuse päevi. Uues telefonis polnud kursus valitud. |
+| 04 | Muudatuste teavitused | Pooled tudengid lülitasid teavitused välja, sest neid tuli ka teiste rühmade kohta. |
+| 06 | Ainult oma eriala ained | Eriala valik töötab ja nimekirjas on ainult oma eriala ained. Aga kursuse grupivestluses küsitakse sama palju kui enne, mis tund homme on. Mitu tudengit ütles, et ei tea, kust tunniplaani üldse leida. |
+| 07 | Valitud vaade jääb meelde | Vaade jääb meelde, aga tudengid jõuavad ikka valesse ruumi, sest valikained on ÕIS-is. |
+| 08 | Kalendrivaade | Enamik tudengeid kasutab ikka oma Google'i kalendrit ja kooli kalendrivaadet ei ava. |
+| 10 | Isiklik tunniplaan | Kool läheb üle uuele tunniplaanisüsteemile ja andmevoog katkeb kahe nädala pärast. |
+
+Tiimi 06 kaart lähtub teie Issue #1 probleemist 2. Kui valisite muu lahenduse, öelge seda õpetajale.
 
 ### Neli küsimust
 

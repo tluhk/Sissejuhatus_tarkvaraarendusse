@@ -219,7 +219,7 @@ Kaart: tagasiside teie lahenduse kohta kuu aega pärast avaldamist.
 
 Vastused: `decisions/005-kasutuselevott-ja-areng.md`. Issue tiimi repos. 35 min.
 
-<!-- Jaga kaardid välja, need on õpetaja juhendis tiimide kaupa. Kaardid on väljamõeldud, aga tehtud iga tiimi enda lahenduse järgi. Üks arvuti tiimi kohta, vastutab tooteomanik, väiksemas tiimis projektijuht. Umbes 35 minutit. Esimene küsimus eristab väljundit ja tulemust. Teine on kõige tähtsam. Kui tiim jääb selle juures toppama, küsi: kas lahendus teeb seda, mida pidi? Kui jah, aga probleem ei kadunud, on viga arusaamises. Kolmas küsimus: Issue luuakse päriselt tiimi repos ja sellel on hinnang. Neljas küsimus: mõõdik peab aitama otsustada, mitte olema külastuste arv. Vastused lähevad faili decisions/005 ja see läheb release'i v1.0.0. -->
+<!-- Kaardid on tiimide kaupa õppija juhendis, oodatav suund on õpetaja juhendis. Kaardid on väljamõeldud, aga tehtud iga tiimi enda lahenduse järgi. Üks arvuti tiimi kohta, vastutab tooteomanik, väiksemas tiimis projektijuht. Umbes 35 minutit. Esimene küsimus eristab väljundit ja tulemust. Teine on kõige tähtsam. Kui tiim jääb selle juures toppama, küsi: kas lahendus teeb seda, mida pidi? Kui jah, aga probleem ei kadunud, on viga arusaamises. Kolmas küsimus: Issue luuakse päriselt tiimi repos ja sellel on hinnang. Neljas küsimus: mõõdik peab aitama otsustada, mitte olema külastuste arv. Vastused lähevad faili decisions/005 ja see läheb release'i v1.0.0. -->
 
 ---
 
