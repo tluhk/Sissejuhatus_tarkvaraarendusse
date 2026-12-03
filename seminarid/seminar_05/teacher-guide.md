@@ -44,7 +44,7 @@ Osa kaarte viib parandusele, osa uue uurimiseni, nii et klass näeb mõlemat juh
 
 | Tiim | Lahendus | Kaart: „kuu aega pärast avaldamist...” | Oodatav suund |
 |---|---|---|---|
-| 01 | Nädala- ja kuuvaade telefonis | 70% kasutajatest avab lehe telefonis, kuuvaadet avati telefonis kaks korda. | parandus |
+| 01 | Nädala ülevaade ja järgmine õppepäev | Ülevaade näitab nädala õppepäevi ja tühjal nädalal järgmist õppepäeva. Aga teisipäeval tõsteti reedene loeng hommikule ja ülevaade näitas veel järgmisel päeval vana aega. Neli tudengit tuli kooli valel ajal. | parandus, seotud tiimi riskiga R4 ja eeldusega E4 |
 | 02 | Järgmine koolipäev avavaates | Tugi sai 6 kirja: tunniplaan näitab vale kursuse päevi. Uues telefonis polnud kursus valitud. | parandus, seotud tiimi kompromissiga otsuses 003 |
 | 04 | Muudatuste teavitused | Pooled tudengid lülitasid teavitused välja, sest neid tuli ka teiste rühmade kohta. | parandus |
 | 06 | Ainult oma eriala ained (Issue #1, probleem 2) | Eriala valik töötab ja nimekirjas on ainult oma eriala ained. Aga kursuse grupivestluses küsitakse sama palju kui enne, mis tund homme on. Mitu tudengit ütles, et ei tea, kust tunniplaani üldse leida. | uus uurimine, seotud tiimi probleemiga 3 (tunniplaani on raske leida) |

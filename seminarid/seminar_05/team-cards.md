@@ -6,9 +6,9 @@ Kujutage ette, et teie lahendus avaldati ja kuu aega hiljem tuli selline tagasis
 
 ## Tiim 01
 
-**Teie lahendus:** nädala- ja kuuvaade telefonis.
+**Teie lahendus:** nädala ülevaade ja järgmine õppepäev.
 
-**Kaart:** 70% kasutajatest avab lehe telefonis, kuuvaadet avati telefonis kaks korda.
+**Kaart:** ülevaade näitab nädala õppepäevi ja tühjal nädalal järgmist õppepäeva. Aga teisipäeval tõsteti reedene loeng hommikule ja ülevaade näitas veel järgmisel päeval vana aega. Neli tudengit tuli kooli valel ajal.
 
 ## Tiim 02
 
