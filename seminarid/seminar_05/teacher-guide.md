@@ -36,7 +36,7 @@ Ajad on soovituslikud.
 
 Iga tiim saab väljamõeldud tagasiside oma lahenduse kohta. Tiim vastab neljale küsimusele failis `decisions/005-kasutuselevott-ja-areng.md` ja loob tiimi repos Issue'i.
 
-Kaardid on õppija juhendis (`seminar.md`) avalikult, nii et tiimid võivad neid juba enne seminari näha. Oodatav suund on ainult siin.
+Kaardid on õppijatele avalikult failis `team-cards.md`, millele viitab õppija juhend (`seminar.md`), nii et tiimid võivad neid juba enne seminari näha. Oodatav suund on ainult siin.
 
 ### Kaardid ja oodatav suund
 
