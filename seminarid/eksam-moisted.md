@@ -61,17 +61,11 @@ Seminaride 4 ja 5 viimasel slaidil on õpetaja enda loetelu „Tänased mõisted
 | kosemudel (Waterfall) | etapid järjest, tulemus selgub lõpus | (1) T, (1) K, (2) T, (3) T |
 | agiilne arendus | väärtused: koostöö, sage tagasiside, plaani kohandamine | (1) T, (1) K, (2) T, (2) U, (3) T |
 | kosemudeli ja agiilse arenduse sobivus | valik sõltub nõuete stabiilsusest ja riskist | (1) T, (2) S, (3) T, (3) K |
-| iteratiivne arendus | lahendust täpsustatakse korduvate ringidega | (1) T, (3) T |
-| inkrementaalne arendus | tervik kasvab kasutatavate osade kaupa | (1) T, (3) M |
+| iteratiivne ja inkrementaalne arendus | lahendust täpsustatakse korduvate ringidega; tervik kasvab kasutatavate osade kaupa | (1) T, (3) T |
 | MVP | väikseim kasutatav toode oletuse kontrolliks, mitte katkine toode | (1) T, (2) S, (3) T |
 | Scrum | agiilne raamistik sprintide ja rollidega | (1) U, (2) U, (3) T põgusalt |
 | sprint | Scrumi ajaliselt piiratud tsükkel | (3) M |
-| Scrum master | Scrumi protsessi läbiviija | (2) S, (3) S |
 | Kanban | nähtav töövoog tahvlil | (1) U, (2) T, (3) T |
-| DevOps | ainult kodutöö video kaudu | (1) U |
-| Lean | väärtus, õppimine, raiskamise vähendamine | (3) M |
-| agiilse tarkvaraarenduse manifest | dokument, mis selgitab agiilsete meetodite tekkepõhjust | (2) S, (2) U |
-| GOV.UK discovery- ja alpha-etapp | uurimine enne ehitamist; riskantsete oletuste katsetamine | (2) M, (3) T |
 
 ## 3. Rollid
 
@@ -116,9 +110,6 @@ Seminaris 3 jäi see osa ajapuudusel peaaegu käsitlemata. Õppijad tegid selle 
 | Mõiste | Lühiselgitus | Kus |
 |---|---|---|
 | süsteemi kontseptsioon | mis süsteem, kellele, kuidas põhimõtteliselt töötab | (3) T, (3) K |
-| süsteemi piir | mis jääb süsteemi sisse ja mis välja | (3) M, (3) K |
-| osalised | kes süsteemiga suhtleb | (3) M, (3) K |
-| kõrgtaseme arhitektuur | suuremad osad, nende vastutus ja seosed | (3) M, (3) K |
 | välised sõltuvused | välised süsteemid, nt ÕIS | (3) M, (3) K, (4) T |
 
 ## 6. Kvaliteet ja testimine
@@ -132,15 +123,11 @@ Seminaris 3 jäi see osa ajapuudusel peaaegu käsitlemata. Õppijad tegid selle 
 | piiri allikas | arv tuleb uuringust või parameetrist, mitte peast | (4) T, (4) U |
 | kvaliteedi vaatenurgad | kasutaja, organisatsioon, arendaja, käitaja, ühiskond | (4) T |
 | kompromiss (trade-off) | teadlik ja kirja pandud loobumine | (4) T, (4) K |
-| tehniline võlg | kiire tarne jätab korrastamise hilisemaks | (4) M |
 | ligipääsetavus | ekraanilugeja, klaviatuur, väike ekraan, aeglane võrk | (4) T |
 | privaatsus, andmete minimeerimine | kas andmeid on vaja, kellel on ligipääs, kui kaua neid hoitakse | (4) T |
 | testimine | oodatud ja tegeliku tulemuse võrdlus kindlates tingimustes | (3) T, (4) T |
 | testjuhtum | eeldused, sammud, oodatud tulemus | (4) T, (4) K |
-| kontrolltingimus vs testjuhtum | mis peab olema tõsi vs kuidas seda kontrollida | (4) M |
 | vea olukorra testimine | tühi sisend, katkenud võrk | (4) T, (4) K |
-| automaattest | testi teeb masin | (3) S, (4) S |
-| vastuvõtutest | kas süsteem rahuldab kasutaja vajadust | (4) M |
 
 ## 7. Viga, silumine ja ülevaatus
 
@@ -178,7 +165,6 @@ Seminaris 3 jäi see osa ajapuudusel peaaegu käsitlemata. Õppijad tegid selle 
 | ajahinnang ja tegelik aeg | hinnangu ja tegeliku aja vahest õpitakse plaanima | (2) M, (3) K, (4) T, (4) K |
 | WIP-piirang | korraga pooleli olevat tööd piiratakse | (2) M, (3) M, (4) T |
 | blokeerija (blocker) | takistus, mille tõttu töö ei saa edasi minna | (4) T |
-| silt `blocked`, „Mark as blocked by” | | (4) M, (4) K |
 
 ## 10. Avaldamine ja tagasiside (seminar 5)
 
@@ -189,7 +175,6 @@ Seminaris 3 jäi see osa ajapuudusel peaaegu käsitlemata. Õppijad tegid selle 
 | tagasipööramise tingimus | kirjutatakse üles enne avaldamist | (5) P |
 | väljund, tulemus, mõju | mida tegime; mida inimene saab teisiti teha; kas probleem vähenes | (5) P |
 | edevusmõõdik ja otsustusmõõdik | number, mis näeb hea välja, vs number, mis aitab otsustada | (5) P |
-| seire | süsteemi pidev jälgimine | (5) P |
 | järgmine ring: parandus vs uus uurimine | viga lahenduses vs viga probleemist arusaamises | (5) P |
 
 ## 11. Töövahendid ja arenduskeskkond
@@ -198,10 +183,7 @@ Seminaris 3 jäi see osa ajapuudusel peaaegu käsitlemata. Õppijad tegid selle 
 |---|---|---|
 | arenduskeskkond | arendamiseks vajalike töövahendite ja seadistuste kogum | (1) T, (1) K |
 | tekstiredaktor, koodiredaktor, IDE | IDE koondab redaktori, käivitamise, silumise ja versioonihalduse | (1) T, (1) K |
-| VS Code, laiendused, Source Control | | (1) T, (2) T, (4) S |
-| paketihaldur | programmide paigaldamine terminalist | (1) T |
-| Node.js, npm | JavaScript väljaspool brauserit; pakettide haldus | (1) T |
-| Docker, konteiner | rakendus pakitakse koos käituskeskkonnaga | (1) T |
+| VS Code, Source Control | Source Control on VS Code'i vaade Giti muudatuste, commit'ide ja harude jaoks | (1) T, (2) T, (4) S |
 
 ## 12. Terminal
 
@@ -210,7 +192,6 @@ Seminaris 3 jäi see osa ajapuudusel peaaegu käsitlemata. Õppijad tegid selle 
 | terminal, käsukest (shell) | tekstikäskude liides; programm, mis käske tõlgendab | (1) T, (1) K |
 | Bash, Zsh, PowerShell, Git Bash | levinud käsukestad | (1) T |
 | `pwd`, `ls` | praegune kaust, kausta sisu | (1) T, (1) K, (2) T |
-| `cd` | kaustade vahel liikumine | (1) U |
 | terminal ≠ Git ≠ GitHub | eraldi asjad | (1) T |
 
 ## 13. Git
@@ -235,7 +216,6 @@ Seminaris 3 jäi see osa ajapuudusel peaaegu käsitlemata. Õppijad tegid selle 
 | `git log --oneline` | commit'ide ajalugu | (4) T, (5) P |
 | `git diff` | commit'imata muudatused | (1) K, (4) T |
 | `git restore` | viib faili viimase commit'i seisu | (4) T, (4) K vabatahtlik |
-| `git revert` | parandav vastupidine commit | (4) M |
 | tag | märgib kindlat commit'i (versioon) | (2) T, (3) S, (5) P |
 
 ## 14. GitHubi koostöö
@@ -244,19 +224,12 @@ Seminaris 3 jäi see osa ajapuudusel peaaegu käsitlemata. Õppijad tegid selle 
 |---|---|---|
 | töövoog Issue → haru → commit → push → PR → ülevaatus → merge | | (1) K, (2) T, (3) K |
 | pull request (PR) | palve muudatus üle vaadata ja ühendada | (1) K, (2) T, (3) T |
-| Approve / Request changes | | (1) K, (2) M |
-| `Closes #N` | seob PR-i Issue'ga | (1) K, (2) T |
-| organisatsioon | tiimirepode ühine koht | (2) T |
-| suhteline link vs täislink | suhteline töötab ainult sama repo sees | (4) T, (4) K |
-| GitHub CLI (`gh`) | GitHubi käsureatööriist | (1) T, valikuline |
-| HTTPS ja SSH | ühendusviisid; kursusel kasutatakse HTTPS-i | (1) T |
 
 ## 15. Release ja dokumenteerimine
 
 | Mõiste | Lühiselgitus | Kus |
 |---|---|---|
 | release / GitHub Release | versiooni hetkeseis koos kirjeldusega | (1) T, (2) T, (2–5) K |
-| versiooninumber v0.1.0 … v1.0.0 | | (2) T |
 | release notes | hetkeseis, otsused, lahtised küsimused, ajahinnangute võrdlus | (2) M, (2–4) K |
 | release'ide ajajoon | mida arvasime, mis muutis arusaama, mida otsustasime | (5) P, (5) K |
 | otsuste logi / otsusefail | valik, alternatiivid, põhjendus | (1) T, (3) T, (4) T, (2–5) K |
@@ -264,7 +237,6 @@ Seminaris 3 jäi see osa ajapuudusel peaaegu käsitlemata. Õppijad tegid selle 
 | refleksioon | mida tegin, mida õppisin | (1) T, (2) T, (1–5) K |
 | README | projekti ülevaade | (1) T, (2) T |
 | Markdown | lihtne märgistuskeel; kirjeldab struktuuri, mitte kujundust | (1) T, (1) K |
-| nimetamise konventsioonid | ilma tühikute ja täpitähtedeta | (2) T |
 
 ## 16. AI tarkvaraarenduses
 
@@ -279,18 +251,17 @@ Seminaris 3 jäi see osa ajapuudusel peaaegu käsitlemata. Õppijad tegid selle 
 
 ## 17. Litsentsid
 
-Seminaris 2 jäid litsentsid salvestuse järgi käsitlemata ja seminaris 4 käsitleti neid põgusalt. Testis ainult üldtasemel.
+Seminaris 2 jäid litsentsid salvestuse järgi käsitlemata ja seminaris 4 käsitleti neid põgusalt. Testis ainult üldtasemel, litsentsitüüpe (MIT, GPL, CC BY) ei küsita.
 
 | Mõiste | Lühiselgitus | Kus |
 |---|---|---|
 | litsents | luba materjali kasutada, muuta ja jagada | (2) M, (4) T põgusalt, (4) U |
 | avalik repo ≠ kasutusluba | | (2) M |
-| MIT, GPL, CC BY | lubav, copyleft, viitamisnõudega | (2) M |
 
 ## Ettevaatust testis
 
-- **Ainult materjalis (M)** olevaid mõisteid tunnis ei käsitletud. Nendega võis õppija kokku puutuda ainult kodutööd tehes või materjali lugedes. Selliseid mõisteid on seminarides 2 ja 3 kõige rohkem: tõend ja tõlgendus, litsentsid, süsteemi piir ja kõrgtaseme arhitektuur, sprint, Lean.
-- **Ainult suuliselt (S)** käsitletud mõisteid materjalis ei ole: persona, agiilse tarkvaraarenduse manifest, epic, release candidate. Puudujad ei saa neid kusagilt järele vaadata.
-- **Kodutöös uurida (U):** Scrum, Kanban, DevOps, `cd`, `git status`, `git add` (kodutöö 1), agiilne manifest (seminari 2 suuline korraldus), piiri allikas ja litsentsi kontroll (kodutöö 4).
+- **Ainult materjalis (M)** olevaid mõisteid tunnis ei käsitletud. Nendega võis õppija kokku puutuda ainult kodutööd tehes või materjali lugedes. Selliseid mõisteid on seminarides 2 ja 3 kõige rohkem: tõend ja tõlgendus, probleemiväide, litsentsid, sprint.
+- **Ainult suuliselt (S)** käsitletud mõisteid materjalis ei ole: kliendi briif, persona, epic ja alampilet. Puudujad ei saa neid kusagilt järele vaadata.
+- **Kodutöös uurida (U):** Scrum, Kanban, `git status`, `git add` (kodutöö 1), piiri allikas ja litsentsi kontroll (kodutöö 4).
 - **Seminar 5** toimub täna. Selle mõisted on plaani järgi; pärast seminari tasub üle vaadata, mis jõuti tegelikult läbi võtta.
 - Seminari 3 salvestuses (T1 1:19:48) ütles õppejõud, et eksamil tuleb tõenäoliselt test meetodite ja elutsükli kohta ning et MVP-d peab oskama selgitada.
