@@ -24,7 +24,7 @@ Need mõisted on tunnis käsitletud, enamasti mitmes seminaris, ja neid on kodut
 - **Tarkvara ja arendus:** programm ja tarkvara, tarkvaraarendus ≠ programmeerimine, elutsükkel ja selle etapid, elutsükkel kui ring.
 - **Tööviisid:** kosemudel ja agiilne arendus, iteratiivne arendus, MVP, Kanban.
 - **Rollid:** roll ja inimene, tooteomanik, projektijuht, release manager, testija.
-- **Probleem ja nõuded:** soov, probleem ja lahendusidee, kasutajalugu, kontrolltingimus, funktsionaalne ja mittefunktsionaalne nõue (kvaliteediomadus).
+- **Probleem ja nõuded:** kasutajalugu, kontrolltingimus, funktsionaalne ja mittefunktsionaalne nõue (kvaliteediomadus).
 - **Kvaliteet ja vead:** testjuhtum, viga, silumine, koodi ülevaatus, kompromiss.
 - **Risk:** eeldus, risk, maandus, riskikaart, vastutaja kui roll.
 - **Töö planeerimine:** Issue, backlog, ajahinnang ja tegelik aeg, WIP-piirang, blokeerija.
@@ -88,7 +88,6 @@ Seminaride 4 ja 5 viimasel slaidil on õpetaja enda loetelu „Tänased mõisted
 
 | Mõiste | Selgitus | Kus |
 |---|---|---|
-| soov, probleem, lahendusidee | Soov on see, mida klient ütleb, näiteks „tahame äppi”. Probleem on takistus, mis kasutajal päriselt on. Lahendusidee on viis, kuidas seda takistust vähendada. | (2) T, (3) S |
 | kliendi briif | Kliendi lühike ja sageli ebamäärane kirjeldus sellest, mida ta tahab. Briif on uurimise algus, mitte valmis nõue. | (2) S, (3) S |
 | kasutajaintervjuu, vaatlus | Intervjuus küsitakse, kuidas kasutaja viimati asja päriselt tegi, mitte mida ta arvab või tahaks. Vaatlusel jälgitakse, kuidas ta seda teeb. | (2) T, (2) K |
 | tõend, tõlgendus, oletus | Tõend on see, mida nägime või kuulsime. Tõlgendus on see, mida me sellest järeldame. Oletus on väide, mida pole veel kontrollitud. | (2) M, (2) K; tõend (3) T |
