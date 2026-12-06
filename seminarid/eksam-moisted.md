@@ -189,8 +189,8 @@ Seminaris 3 jäi see osa ajapuudusel peaaegu käsitlemata. Õppijad tegid selle 
 | Mõiste | Selgitus | Kus |
 |---|---|---|
 | terminal, käsukest (shell) | Terminal on aken, kuhu kirjutatakse tekstikäske. Käsukest on programm, mis neid käske tõlgendab ja täidab. | (1) T, (1) K |
-| Bash, Zsh, PowerShell, Git Bash | Levinud käsukestad. Bash ja Zsh on Linuxis ja macOS-is, PowerShell Windowsis. Kursusel kasutatakse Windowsis Git Bashi. | (1) T |
-| `pwd`, `ls` | `pwd` näitab, millises kaustas oled. `ls` näitab, mis selles kaustas on. | (1) T, (1) K, (2) T |
+| Bash, Zsh, PowerShell, Git Bash | Levinud käsukestad ehk programmid, mis täidavad terminali kirjutatud käske. Bash ja Zsh on Linuxis ja macOS-is, PowerShell Windowsis. Kursusel kasutatakse Windowsis Git Bashi. | (1) T |
+| `pwd`, `ls` | Terminali käsud. `pwd` näitab, millises kaustas oled. `ls` näitab, mis selles kaustas on. | (1) T, (1) K, (2) T |
 | terminal ≠ Git ≠ GitHub | Terminal on koht, kuhu käske kirjutada. Git on programm, mida terminalis kasutatakse. GitHub on veebisait, kus repod asuvad. | (1) T |
 
 ## 13. Git
@@ -204,17 +204,17 @@ Seminaris 3 jäi see osa ajapuudusel peaaegu käsitlemata. Õppijad tegid selle 
 | commit | Salvestatud muudatus koos sõnumiga, mis ütleb, mis muutus. Commit'idest tekib projekti ajalugu. | (1) T, (2) T, (1–4) K |
 | üks commit = üks loogiline muudatus | Iga commit sisaldab ühte terviklikku muudatust. Eesmärk on loetav ajalugu, mitte võimalikult palju commit'e. | (2) T, (3) T, (5) P |
 | commit'i sõnum | Hea sõnum ütleb lühidalt, mis muutus, näiteks „Add timetable problem candidates”. „fix” või „muudatused” ei ütle midagi. | (1) T, (2) T, (4) T |
-| `git add`, ettevalmistusala (staging) | `git add` valib, millised muudatused lähevad järgmisse commit'i. Valitud muudatused ootavad ettevalmistusalas. | (1) U, (2) T |
-| push, pull | `git push` saadab sinu commit'id GitHubi. `git pull` toob teiste muudatused GitHubist sinu arvutisse. | (1) T, (2) T |
+| `git add`, ettevalmistusala (staging) | Giti käsk, mis kirjutatakse terminali. `git add` valib, millised muudatused lähevad järgmisse commit'i. Valitud muudatused ootavad ettevalmistusalas. | (1) U, (2) T |
+| push, pull | Giti käsud, mis kirjutatakse terminali. `git push` saadab sinu commit'id GitHubi. `git pull` toob teiste muudatused GitHubist sinu arvutisse. | (1) T, (2) T |
 | salvestamine vs commit vs push | Salvestamine kirjutab faili arvutisse. Commit paneb muudatuse Giti ajalukku sinu arvutis. Push saadab selle GitHubi, kus teised seda näevad. | (1) T, (1) K |
-| `git status` | Näitab, millises harus oled ja millised failid on muutunud või commit'i jaoks valitud. | (1) U, (2) M |
+| `git status` | Giti käsk, mis kirjutatakse terminali. Näitab, millises harus oled ja millised failid on muutunud või commit'i jaoks valitud. | (1) U, (2) M |
 | haru (branch), peaharu | Eraldi tööliin, kus saad muudatusi teha teisi segamata. Peaharu (`main`) peab alati töötama. | (1) K, (2) T |
-| `git switch` / `git checkout` | `git switch` viib sind teise harusse. `git checkout` on sama käsu vanem kuju. | (1) K, (2) T |
+| `git switch` / `git checkout` | Giti käsud, mis kirjutatakse terminali. `git switch` viib sind teise harusse. `git checkout` on sama käsu vanem kuju. | (1) K, (2) T |
 | merge | Ühe haru muudatuste liitmine teise haruga, tavaliselt põhiharuga. | (1) K, (2) T |
 | merge-konflikt | Tekib, kui kaks haru muutsid sama faili samas kohas. Git ei oska valida, kumb jääb, ja selle otsustab inimene. | (2) T, (3) T põgusalt, (3) K, (4) T |
-| `git log --oneline` | Näitab commit'ide ajalugu, iga commit ühel real. | (4) T, (5) P |
-| `git diff` | Näitab, mis on failides muutunud võrreldes viimase commit'iga. | (1) K, (4) T |
-| `git restore` | Tühistab faili commit'imata muudatused ja viib faili tagasi viimase commit'i seisu. | (4) T, (4) K vabatahtlik |
+| `git log --oneline` | Giti käsk, mis kirjutatakse terminali. Näitab commit'ide ajalugu, iga commit ühel real. | (4) T, (5) P |
+| `git diff` | Giti käsk, mis kirjutatakse terminali. Näitab, mis on failides muutunud võrreldes viimase commit'iga. | (1) K, (4) T |
+| `git restore` | Giti käsk, mis kirjutatakse terminali. Tühistab faili commit'imata muudatused ja viib faili tagasi viimase commit'i seisu. | (4) T, (4) K vabatahtlik |
 | tag | Silt, mis märgib kindlat commit'i, tavaliselt versiooni, näiteks `v0.2.0`. | (2) T, (3) S, (5) P |
 
 ## 14. GitHubi koostöö
