@@ -100,7 +100,7 @@ Seminaride 4 ja 5 viimasel slaidil on õpetaja enda loetelu „Tänased mõisted
 | kasutajalugu | Vajadus kasutaja vaatest kujul „Kasutajana soovin …, et …”. Ütleb, kes mida vajab ja miks. | (3) T, (3) K |
 | kontrolltingimus | Tingimus, mille järgi saab kontrollida, kas kasutajalugu on täidetud. Näiteks „järgmine koolipäev on näha ilma kerimata”. | (3) T, (3) K, (4) T |
 | funktsionaalne nõue | Ütleb, mida süsteem peab tegema. Näiteks „süsteem näitab valitud kursuse järgmist koolipäeva”. | (3) T, (4) T |
-| epic, alampilet | Epic on töö, mis on ühe Issue jaoks liiga suur. See jagatakse alampiletiteks, mida saab ükshaaval teha. | (2) S, (3) S |
+| epic, alampilet | Epic on suur töö, mida ei saa teha korraga, näiteks „tudeng näeb oma isiklikku tunniplaani”. See jagatakse väiksemateks Issue'deks ehk alampiletiteks, näiteks „kursuse valik”, „nädalavaade” ja „muudatuste märge”. Igaüks neist on paari tunni töö ja selle saab eraldi valmis teha ja üle vaadata. Epic on valmis, kui kõik alampiletid on valmis. | (2) S, (3) S |
 
 ## 5. Süsteemi kontseptsioon
 
